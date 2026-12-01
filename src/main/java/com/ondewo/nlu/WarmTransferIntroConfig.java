@@ -7,11 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * The configuration of one warm transfer intro, as resolved by the caller of
- * &lt;code&gt;PrepareWarmTransferIntro&lt;/code&gt;. A text left empty (or unset, for an &lt;code&gt;optional&lt;/code&gt; field) falls back
- * to the agent's default text for the language (&lt;code&gt;Agent.warm_transfer_settings&lt;/code&gt;), then to the built-in
- * default. Texts are spoken to the target, never to the caller, except &lt;code&gt;caller_declined_message&lt;/code&gt; and
- * &lt;code&gt;caller_unreachable_message&lt;/code&gt;.
+ * The configuration of one warm transfer intro, as resolved by the caller of &lt;code&gt;PrepareWarmTransferIntro&lt;/code&gt;. A text left empty (or unset, for an &lt;code&gt;optional&lt;/code&gt; field) falls back to the agent's default text for the language (&lt;code&gt;Agent.warm_transfer_settings&lt;/code&gt;), then to the built-in default. Texts are spoken to the target, never to the caller, except &lt;code&gt;caller_declined_message&lt;/code&gt; and &lt;code&gt;caller_unreachable_message&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.WarmTransferIntroConfig}
@@ -1078,11 +1074,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * The configuration of one warm transfer intro, as resolved by the caller of
-   * &lt;code&gt;PrepareWarmTransferIntro&lt;/code&gt;. A text left empty (or unset, for an &lt;code&gt;optional&lt;/code&gt; field) falls back
-   * to the agent's default text for the language (&lt;code&gt;Agent.warm_transfer_settings&lt;/code&gt;), then to the built-in
-   * default. Texts are spoken to the target, never to the caller, except &lt;code&gt;caller_declined_message&lt;/code&gt; and
-   * &lt;code&gt;caller_unreachable_message&lt;/code&gt;.
+   * The configuration of one warm transfer intro, as resolved by the caller of &lt;code&gt;PrepareWarmTransferIntro&lt;/code&gt;. A text left empty (or unset, for an &lt;code&gt;optional&lt;/code&gt; field) falls back to the agent's default text for the language (&lt;code&gt;Agent.warm_transfer_settings&lt;/code&gt;), then to the built-in default. Texts are spoken to the target, never to the caller, except &lt;code&gt;caller_declined_message&lt;/code&gt; and &lt;code&gt;caller_unreachable_message&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.WarmTransferIntroConfig}

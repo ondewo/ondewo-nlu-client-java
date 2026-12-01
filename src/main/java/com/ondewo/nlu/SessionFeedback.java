@@ -9,12 +9,7 @@ package com.ondewo.nlu;
  * <pre>
  * A single piece of user feedback about a whole session or a single session step (turn).
  *
- * The rating is intentionally extensible: &lt;code&gt;rating&lt;/code&gt; carries the thumbs signal surfaced in the UI
- * today, while &lt;code&gt;score&lt;/code&gt; and &lt;code&gt;categorical_value&lt;/code&gt; allow richer scales (star / NPS / CSAT)
- * to be added later without a schema change. The feedback is pinned to the exact forensic context it is
- * about (&lt;code&gt;session_id&lt;/code&gt;, &lt;code&gt;session_step_id&lt;/code&gt;, &lt;code&gt;response_id&lt;/code&gt;,
- * &lt;code&gt;session_step_llm_telemetry_id&lt;/code&gt;) so the full conversation state up to the feedback can be
- * reconstructed from the already-persisted session step.
+ * The rating is intentionally extensible: &lt;code&gt;rating&lt;/code&gt; carries the thumbs signal surfaced in the UI today, while &lt;code&gt;score&lt;/code&gt; and &lt;code&gt;categorical_value&lt;/code&gt; allow richer scales (star / NPS / CSAT) to be added later without a schema change. The feedback is pinned to the exact forensic context it is about (&lt;code&gt;session_id&lt;/code&gt;, &lt;code&gt;session_step_id&lt;/code&gt;, &lt;code&gt;response_id&lt;/code&gt;, &lt;code&gt;session_step_llm_telemetry_id&lt;/code&gt;) so the full conversation state up to the feedback can be reconstructed from the already-persisted session step.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.SessionFeedback}
@@ -1269,12 +1264,7 @@ private static final long serialVersionUID = 0L;
    * <pre>
    * A single piece of user feedback about a whole session or a single session step (turn).
    *
-   * The rating is intentionally extensible: &lt;code&gt;rating&lt;/code&gt; carries the thumbs signal surfaced in the UI
-   * today, while &lt;code&gt;score&lt;/code&gt; and &lt;code&gt;categorical_value&lt;/code&gt; allow richer scales (star / NPS / CSAT)
-   * to be added later without a schema change. The feedback is pinned to the exact forensic context it is
-   * about (&lt;code&gt;session_id&lt;/code&gt;, &lt;code&gt;session_step_id&lt;/code&gt;, &lt;code&gt;response_id&lt;/code&gt;,
-   * &lt;code&gt;session_step_llm_telemetry_id&lt;/code&gt;) so the full conversation state up to the feedback can be
-   * reconstructed from the already-persisted session step.
+   * The rating is intentionally extensible: &lt;code&gt;rating&lt;/code&gt; carries the thumbs signal surfaced in the UI today, while &lt;code&gt;score&lt;/code&gt; and &lt;code&gt;categorical_value&lt;/code&gt; allow richer scales (star / NPS / CSAT) to be added later without a schema change. The feedback is pinned to the exact forensic context it is about (&lt;code&gt;session_id&lt;/code&gt;, &lt;code&gt;session_step_id&lt;/code&gt;, &lt;code&gt;response_id&lt;/code&gt;, &lt;code&gt;session_step_llm_telemetry_id&lt;/code&gt;) so the full conversation state up to the feedback can be reconstructed from the already-persisted session step.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.SessionFeedback}

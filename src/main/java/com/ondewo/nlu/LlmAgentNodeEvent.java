@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Emitted on a streaming DetectIntent when a node of an AI Team graph starts, completes or fails.
- * A node inside a nested graph (a subgraph, or a member agent of a supervisor or swarm) is reported too,
- * with its full &lt;code&gt;llm_agent_node_event_node_path&lt;/code&gt;.
+ * Emitted on a streaming DetectIntent when a node of an AI Team graph starts, completes or fails. A node inside a nested graph (a subgraph, or a member agent of a supervisor or swarm) is reported too, with its full &lt;code&gt;llm_agent_node_event_node_path&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmAgentNodeEvent}
@@ -637,9 +635,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Emitted on a streaming DetectIntent when a node of an AI Team graph starts, completes or fails.
-   * A node inside a nested graph (a subgraph, or a member agent of a supervisor or swarm) is reported too,
-   * with its full &lt;code&gt;llm_agent_node_event_node_path&lt;/code&gt;.
+   * Emitted on a streaming DetectIntent when a node of an AI Team graph starts, completes or fails. A node inside a nested graph (a subgraph, or a member agent of a supervisor or swarm) is reported too, with its full &lt;code&gt;llm_agent_node_event_node_path&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmAgentNodeEvent}

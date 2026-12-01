@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Controls one turn of a session. Sent as &lt;code&gt;StreamingDetectIntentRequest.turn_control&lt;/code&gt; on a call-length
- * stream, or in an &lt;code&gt;InterruptTurnRequest&lt;/code&gt;.
+ * Controls one turn of a session. Sent as &lt;code&gt;StreamingDetectIntentRequest.turn_control&lt;/code&gt; on a call-length stream, or in an &lt;code&gt;InterruptTurnRequest&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.TurnControl}
@@ -438,8 +437,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Controls one turn of a session. Sent as &lt;code&gt;StreamingDetectIntentRequest.turn_control&lt;/code&gt; on a call-length
-   * stream, or in an &lt;code&gt;InterruptTurnRequest&lt;/code&gt;.
+   * Controls one turn of a session. Sent as &lt;code&gt;StreamingDetectIntentRequest.turn_control&lt;/code&gt; on a call-length stream, or in an &lt;code&gt;InterruptTurnRequest&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.TurnControl}

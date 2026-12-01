@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Native-safety breakdown aggregate across the LLM calls in scope. Computed from
- * the per-call LlmSafetyAssessment records.
+ * Native-safety breakdown aggregate across the LLM calls in scope. Computed from the per-call LlmSafetyAssessment records.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmSafetyStats}
@@ -368,8 +367,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Native-safety breakdown aggregate across the LLM calls in scope. Computed from
-   * the per-call LlmSafetyAssessment records.
+   * Native-safety breakdown aggregate across the LLM calls in scope. Computed from the per-call LlmSafetyAssessment records.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmSafetyStats}

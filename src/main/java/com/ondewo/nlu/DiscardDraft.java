@@ -7,11 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Discards the session step of a preemptive draft: a turn the client started speculatively on a partial
- * transcript and then did not use. The server deletes the session step only when it belongs to this session and its
- * request carried &lt;code&gt;QueryParameters.preemptive_draft&lt;/code&gt; = true; it answers
- * &lt;code&gt;TURN_CONTROL_ACK_STATUS_DRAFT_DISCARDED&lt;/code&gt;. Any other step is kept and the server answers
- * &lt;code&gt;TURN_CONTROL_ACK_STATUS_UNKNOWN_TURN&lt;/code&gt;.
+ * Discards the session step of a preemptive draft: a turn the client started speculatively on a partial transcript and then did not use. The server deletes the session step only when it belongs to this session and its request carried &lt;code&gt;QueryParameters.preemptive_draft&lt;/code&gt; = true; it answers &lt;code&gt;TURN_CONTROL_ACK_STATUS_DRAFT_DISCARDED&lt;/code&gt;. Any other step is kept and the server answers &lt;code&gt;TURN_CONTROL_ACK_STATUS_UNKNOWN_TURN&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.DiscardDraft}
@@ -266,11 +262,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Discards the session step of a preemptive draft: a turn the client started speculatively on a partial
-   * transcript and then did not use. The server deletes the session step only when it belongs to this session and its
-   * request carried &lt;code&gt;QueryParameters.preemptive_draft&lt;/code&gt; = true; it answers
-   * &lt;code&gt;TURN_CONTROL_ACK_STATUS_DRAFT_DISCARDED&lt;/code&gt;. Any other step is kept and the server answers
-   * &lt;code&gt;TURN_CONTROL_ACK_STATUS_UNKNOWN_TURN&lt;/code&gt;.
+   * Discards the session step of a preemptive draft: a turn the client started speculatively on a partial transcript and then did not use. The server deletes the session step only when it belongs to this session and its request carried &lt;code&gt;QueryParameters.preemptive_draft&lt;/code&gt; = true; it answers &lt;code&gt;TURN_CONTROL_ACK_STATUS_DRAFT_DISCARDED&lt;/code&gt;. Any other step is kept and the server answers &lt;code&gt;TURN_CONTROL_ACK_STATUS_UNKNOWN_TURN&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.DiscardDraft}

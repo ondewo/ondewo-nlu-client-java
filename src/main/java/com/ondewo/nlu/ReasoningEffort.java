@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Effort level for reasoning models (e.g. o1, o3). Controls the trade-off
- * between speed and quality.
+ * Effort level for reasoning models (e.g. o1, o3). Controls the trade-off between speed and quality.
  * </pre>
  *
  * Protobuf enum {@code ondewo.nlu.ReasoningEffort}

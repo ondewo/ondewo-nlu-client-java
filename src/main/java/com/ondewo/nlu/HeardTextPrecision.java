@@ -56,6 +56,24 @@ public enum HeardTextPrecision
    * <code>HEARD_TEXT_PRECISION_PROPORTIONAL = 4;</code>
    */
   HEARD_TEXT_PRECISION_PROPORTIONAL(4),
+  /**
+   * <pre>
+   * The played share of the audio was measured by the audio player and mapped onto the text through the speech
+   * synthesizer's per-segment text spans; proportionally only inside the segment that was cut.
+   * </pre>
+   *
+   * <code>HEARD_TEXT_PRECISION_SENTENCE_ALIGNED = 5;</code>
+   */
+  HEARD_TEXT_PRECISION_SENTENCE_ALIGNED(5),
+  /**
+   * <pre>
+   * The played share of the audio was measured by the audio player and mapped onto the text through the speech
+   * synthesizer's word timings.
+   * </pre>
+   *
+   * <code>HEARD_TEXT_PRECISION_WORD_TIMED = 6;</code>
+   */
+  HEARD_TEXT_PRECISION_WORD_TIMED(6),
   UNRECOGNIZED(-1),
   ;
 
@@ -109,6 +127,24 @@ public enum HeardTextPrecision
    * <code>HEARD_TEXT_PRECISION_PROPORTIONAL = 4;</code>
    */
   public static final int HEARD_TEXT_PRECISION_PROPORTIONAL_VALUE = 4;
+  /**
+   * <pre>
+   * The played share of the audio was measured by the audio player and mapped onto the text through the speech
+   * synthesizer's per-segment text spans; proportionally only inside the segment that was cut.
+   * </pre>
+   *
+   * <code>HEARD_TEXT_PRECISION_SENTENCE_ALIGNED = 5;</code>
+   */
+  public static final int HEARD_TEXT_PRECISION_SENTENCE_ALIGNED_VALUE = 5;
+  /**
+   * <pre>
+   * The played share of the audio was measured by the audio player and mapped onto the text through the speech
+   * synthesizer's word timings.
+   * </pre>
+   *
+   * <code>HEARD_TEXT_PRECISION_WORD_TIMED = 6;</code>
+   */
+  public static final int HEARD_TEXT_PRECISION_WORD_TIMED_VALUE = 6;
 
 
   public final int getNumber() {
@@ -140,6 +176,8 @@ public enum HeardTextPrecision
       case 2: return HEARD_TEXT_PRECISION_FULL;
       case 3: return HEARD_TEXT_PRECISION_ESTIMATED_SERVER;
       case 4: return HEARD_TEXT_PRECISION_PROPORTIONAL;
+      case 5: return HEARD_TEXT_PRECISION_SENTENCE_ALIGNED;
+      case 6: return HEARD_TEXT_PRECISION_WORD_TIMED;
       default: return null;
     }
   }

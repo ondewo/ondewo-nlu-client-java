@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Audio encoding of the audio content sent in the conversational query request.
- * Refer to the &lt;a href="/speech/docs/basics"&gt;Cloud Speech API documentation&lt;/a&gt; for more details.
+ * Audio encoding of the audio content sent in the conversational query request. Refer to the &lt;a href="/speech/docs/basics"&gt;Cloud Speech API documentation&lt;/a&gt; for more details.
  * </pre>
  *
  * Protobuf enum {@code ondewo.nlu.AudioEncoding}

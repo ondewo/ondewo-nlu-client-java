@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * The calendar granularity of a feedback time series. When set (non-unspecified) it overrides the
- * fixed-width bucket_width_seconds on the request.
+ * The calendar granularity of a feedback time series. When set (non-unspecified) it overrides the fixed-width bucket_width_seconds on the request.
  * </pre>
  *
  * Protobuf enum {@code ondewo.nlu.FeedbackTimeGranularity}
@@ -186,7 +185,7 @@ public enum FeedbackTimeGranularity
   }
   public static com.google.protobuf.Descriptors.EnumDescriptor
       getDescriptor() {
-    return com.ondewo.nlu.SessionProto.getDescriptor().getEnumType(17);
+    return com.ondewo.nlu.SessionProto.getDescriptor().getEnumType(18);
   }
 
   private static final FeedbackTimeGranularity[] VALUES = values();

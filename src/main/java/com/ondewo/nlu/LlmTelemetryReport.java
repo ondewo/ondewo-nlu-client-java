@@ -7,10 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Aggregated telemetry across all LLM calls in one DetectIntent turn, or across
- * a session / agent-domain scope when used as a statistics report payload. The
- * breakdown fields (6+) are populated only for the matching report type; a
- * *_LLM_TOTAL_STATISTICS report populates all of them.
+ * Aggregated telemetry across all LLM calls in one DetectIntent turn, or across a session / agent-domain scope when used as a statistics report payload. The breakdown fields (6+) are populated only for the matching report type; a *_LLM_TOTAL_STATISTICS report populates all of them.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmTelemetryReport}
@@ -1401,10 +1398,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Aggregated telemetry across all LLM calls in one DetectIntent turn, or across
-   * a session / agent-domain scope when used as a statistics report payload. The
-   * breakdown fields (6+) are populated only for the matching report type; a
-   * *_LLM_TOTAL_STATISTICS report populates all of them.
+   * Aggregated telemetry across all LLM calls in one DetectIntent turn, or across a session / agent-domain scope when used as a statistics report payload. The breakdown fields (6+) are populated only for the matching report type; a *_LLM_TOTAL_STATISTICS report populates all of them.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmTelemetryReport}

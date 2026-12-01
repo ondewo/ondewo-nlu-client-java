@@ -5,9 +5,7 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
 /**
  * <pre>
  * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
- * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
- * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
- * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+ * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
  * </pre>
  */
 @io.grpc.stub.annotations.GrpcGenerated
@@ -266,9 +264,7 @@ public final class ContextsGrpc {
   /**
    * <pre>
    * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
-   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
-   * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
-   * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
    * </pre>
    */
   public interface AsyncService {
@@ -338,9 +334,7 @@ public final class ContextsGrpc {
    * Base class for the server implementation of the service Contexts.
    * <pre>
    * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
-   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
-   * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
-   * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
    * </pre>
    */
   public static abstract class ContextsImplBase
@@ -355,9 +349,7 @@ public final class ContextsGrpc {
    * A stub to allow clients to do asynchronous rpc calls to service Contexts.
    * <pre>
    * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
-   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
-   * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
-   * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
    * </pre>
    */
   public static final class ContextsStub
@@ -444,9 +436,7 @@ public final class ContextsGrpc {
    * A stub to allow clients to do synchronous rpc calls to service Contexts.
    * <pre>
    * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
-   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
-   * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
-   * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
    * </pre>
    */
   public static final class ContextsBlockingV2Stub
@@ -527,9 +517,7 @@ public final class ContextsGrpc {
    * A stub to allow clients to do limited synchronous rpc calls to service Contexts.
    * <pre>
    * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
-   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
-   * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
-   * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
    * </pre>
    */
   public static final class ContextsBlockingStub
@@ -610,9 +598,7 @@ public final class ContextsGrpc {
    * A stub to allow clients to do ListenableFuture-style rpc calls to service Contexts.
    * <pre>
    * A context represents additional information included with user input or with an intent returned by the Dialogflow API. Contexts are helpful for differentiating user input which may be vague or have a different meaning depending on additional details from your application such as user setting and preferences, previous user input, where the user is in your application, geographic location, and so on.
-   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent.
-   * Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request.
-   * For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
+   * You can include contexts as input parameters of a &lt;a href="index.html#ondewo.nlu.Sessions.DetectIntent"&gt;DetectIntent&lt;/a&gt; (or &lt;a href="index.html#ondewo.nlu.Sessions.StreamingDetectIntent"&gt;StreamingDetectIntent&lt;/a&gt;) request, or as output contexts included in the returned intent. Contexts expire when an intent is matched, after the number of &lt;code&gt;DetectIntent&lt;/code&gt; requests specified by the &lt;code&gt;lifespan_count&lt;/code&gt; parameter, or after 10 minutes if no intents are matched for a &lt;code&gt;DetectIntent&lt;/code&gt; request. For more information about contexts, see the &lt;a href="https://dialogflow.com/docs/contexts"&gt;Dialogflow documentation&lt;/a&gt;.
    * </pre>
    */
   public static final class ContextsFutureStub

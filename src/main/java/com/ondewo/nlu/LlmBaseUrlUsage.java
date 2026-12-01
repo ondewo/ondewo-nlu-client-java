@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Per-base-URL usage rollup across the scope. One entry per distinct
- * &lt;code&gt;LlmTelemetry.base_url&lt;/code&gt;; calls whose model configuration states no base URL are
- * grouped under an empty &lt;code&gt;base_url&lt;/code&gt;.
+ * Per-base-URL usage rollup across the scope. One entry per distinct &lt;code&gt;LlmTelemetry.base_url&lt;/code&gt;; calls whose model configuration states no base URL are grouped under an empty &lt;code&gt;base_url&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmBaseUrlUsage}
@@ -420,9 +418,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Per-base-URL usage rollup across the scope. One entry per distinct
-   * &lt;code&gt;LlmTelemetry.base_url&lt;/code&gt;; calls whose model configuration states no base URL are
-   * grouped under an empty &lt;code&gt;base_url&lt;/code&gt;.
+   * Per-base-URL usage rollup across the scope. One entry per distinct &lt;code&gt;LlmTelemetry.base_url&lt;/code&gt;; calls whose model configuration states no base URL are grouped under an empty &lt;code&gt;base_url&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmBaseUrlUsage}

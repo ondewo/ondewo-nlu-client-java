@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Typed view of the chunks retrieved for one LLM call. Populated alongside the
- * unstructured &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; Struct (field 18 on
- * LlmTelemetry, kept for back-compat); both carry the same chunk list.
+ * Typed view of the chunks retrieved for one LLM call. Populated alongside the unstructured &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; Struct (field 18 on LlmTelemetry, kept for back-compat); both carry the same chunk list.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmRetrievalMetadata}
@@ -286,9 +284,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Typed view of the chunks retrieved for one LLM call. Populated alongside the
-   * unstructured &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; Struct (field 18 on
-   * LlmTelemetry, kept for back-compat); both carry the same chunk list.
+   * Typed view of the chunks retrieved for one LLM call. Populated alongside the unstructured &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; Struct (field 18 on LlmTelemetry, kept for back-compat); both carry the same chunk list.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmRetrievalMetadata}

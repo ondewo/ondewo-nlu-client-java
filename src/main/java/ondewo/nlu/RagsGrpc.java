@@ -4,8 +4,7 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
  * <pre>
- * Provides RAG and web crawler endpoints.
- * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+ * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
  * </pre>
  */
 @io.grpc.stub.annotations.GrpcGenerated
@@ -976,8 +975,7 @@ public final class RagsGrpc {
 
   /**
    * <pre>
-   * Provides RAG and web crawler endpoints.
-   * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+   * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
    * </pre>
    */
   public interface AsyncService {
@@ -1288,8 +1286,7 @@ public final class RagsGrpc {
   /**
    * Base class for the server implementation of the service Rags.
    * <pre>
-   * Provides RAG and web crawler endpoints.
-   * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+   * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
    * </pre>
    */
   public static abstract class RagsImplBase
@@ -1303,8 +1300,7 @@ public final class RagsGrpc {
   /**
    * A stub to allow clients to do asynchronous rpc calls to service Rags.
    * <pre>
-   * Provides RAG and web crawler endpoints.
-   * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+   * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
    * </pre>
    */
   public static final class RagsStub
@@ -1655,8 +1651,7 @@ public final class RagsGrpc {
   /**
    * A stub to allow clients to do synchronous rpc calls to service Rags.
    * <pre>
-   * Provides RAG and web crawler endpoints.
-   * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+   * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
    * </pre>
    */
   public static final class RagsBlockingV2Stub
@@ -1982,8 +1977,7 @@ public final class RagsGrpc {
   /**
    * A stub to allow clients to do limited synchronous rpc calls to service Rags.
    * <pre>
-   * Provides RAG and web crawler endpoints.
-   * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+   * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
    * </pre>
    */
   public static final class RagsBlockingStub
@@ -2295,8 +2289,7 @@ public final class RagsGrpc {
   /**
    * A stub to allow clients to do ListenableFuture-style rpc calls to service Rags.
    * <pre>
-   * Provides RAG and web crawler endpoints.
-   * Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
+   * Provides RAG and web crawler endpoints. Most of the RAG related endpoints largely mirror &lt;a href="https://github.com/ondewo/ragflow"&gt;RAGFlow's&lt;/a&gt; HTTP API endpoints. For more information on RAGFlow refer to the &lt;a href="https://ragflow.io/docs/dev/"&gt;official documentation&lt;/a&gt;
    * </pre>
    */
   public static final class RagsFutureStub

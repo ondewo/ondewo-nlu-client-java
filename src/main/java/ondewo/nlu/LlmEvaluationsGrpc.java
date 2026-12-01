@@ -4,12 +4,7 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
  * <pre>
- * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
- * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
- * pairwise comparisons, release gates + persisted gate runs, scorecards,
- * per-project evaluation settings (judge configuration), the evaluator registry,
- * golden-transcript recording from sessions, conversation simulation
- * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+ * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
  * </pre>
  */
 @io.grpc.stub.annotations.GrpcGenerated
@@ -2313,12 +2308,7 @@ public final class LlmEvaluationsGrpc {
 
   /**
    * <pre>
-   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
-   * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
-   * pairwise comparisons, release gates + persisted gate runs, scorecards,
-   * per-project evaluation settings (judge configuration), the evaluator registry,
-   * golden-transcript recording from sessions, conversation simulation
-   * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
    * </pre>
    */
   public interface AsyncService {
@@ -3094,12 +3084,7 @@ public final class LlmEvaluationsGrpc {
   /**
    * Base class for the server implementation of the service LlmEvaluations.
    * <pre>
-   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
-   * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
-   * pairwise comparisons, release gates + persisted gate runs, scorecards,
-   * per-project evaluation settings (judge configuration), the evaluator registry,
-   * golden-transcript recording from sessions, conversation simulation
-   * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
    * </pre>
    */
   public static abstract class LlmEvaluationsImplBase
@@ -3113,12 +3098,7 @@ public final class LlmEvaluationsGrpc {
   /**
    * A stub to allow clients to do asynchronous rpc calls to service LlmEvaluations.
    * <pre>
-   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
-   * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
-   * pairwise comparisons, release gates + persisted gate runs, scorecards,
-   * per-project evaluation settings (judge configuration), the evaluator registry,
-   * golden-transcript recording from sessions, conversation simulation
-   * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
    * </pre>
    */
   public static final class LlmEvaluationsStub
@@ -3977,12 +3957,7 @@ public final class LlmEvaluationsGrpc {
   /**
    * A stub to allow clients to do synchronous rpc calls to service LlmEvaluations.
    * <pre>
-   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
-   * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
-   * pairwise comparisons, release gates + persisted gate runs, scorecards,
-   * per-project evaluation settings (judge configuration), the evaluator registry,
-   * golden-transcript recording from sessions, conversation simulation
-   * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
    * </pre>
    */
   public static final class LlmEvaluationsBlockingV2Stub
@@ -4769,12 +4744,7 @@ public final class LlmEvaluationsGrpc {
   /**
    * A stub to allow clients to do limited synchronous rpc calls to service LlmEvaluations.
    * <pre>
-   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
-   * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
-   * pairwise comparisons, release gates + persisted gate runs, scorecards,
-   * per-project evaluation settings (judge configuration), the evaluator registry,
-   * golden-transcript recording from sessions, conversation simulation
-   * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
    * </pre>
    */
   public static final class LlmEvaluationsBlockingStub
@@ -5561,12 +5531,7 @@ public final class LlmEvaluationsGrpc {
   /**
    * A stub to allow clients to do ListenableFuture-style rpc calls to service LlmEvaluations.
    * <pre>
-   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator
-   * runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise),
-   * pairwise comparisons, release gates + persisted gate runs, scorecards,
-   * per-project evaluation settings (judge configuration), the evaluator registry,
-   * golden-transcript recording from sessions, conversation simulation
-   * (standard + adversarial red-teaming), recurring schedules and report artifacts.
+   * LangSmith-style evaluation surface: datasets, examples, experiments, evaluator runs, feedback (LLM-as-judge / human / heuristic / custom code / pairwise), pairwise comparisons, release gates + persisted gate runs, scorecards, per-project evaluation settings (judge configuration), the evaluator registry, golden-transcript recording from sessions, conversation simulation (standard + adversarial red-teaming), recurring schedules and report artifacts.
    * </pre>
    */
   public static final class LlmEvaluationsFutureStub

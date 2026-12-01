@@ -324,4 +324,34 @@ public interface SessionStepOrBuilder extends
    * <code>.ondewo.nlu.LlmTelemetryReport llm_telemetry_report = 11;</code>
    */
   com.ondewo.nlu.LlmTelemetryReportOrBuilder getLlmTelemetryReportOrBuilder();
+
+  /**
+   * <pre>
+   * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+   * stored and ignores a value a client sends.
+   * </pre>
+   *
+   * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+   * @return Whether the interruption field is set.
+   */
+  boolean hasInterruption();
+  /**
+   * <pre>
+   * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+   * stored and ignores a value a client sends.
+   * </pre>
+   *
+   * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+   * @return The interruption.
+   */
+  com.ondewo.nlu.SessionStepInterruption getInterruption();
+  /**
+   * <pre>
+   * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+   * stored and ignores a value a client sends.
+   * </pre>
+   *
+   * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+   */
+  com.ondewo.nlu.SessionStepInterruptionOrBuilder getInterruptionOrBuilder();
 }

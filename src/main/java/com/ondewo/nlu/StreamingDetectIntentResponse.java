@@ -7,10 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * The top-level message returned from the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method.
- * Multiple response messages can be returned in order:
- * 1.  If the input was set to streaming audio, the first one or more messages contain &lt;code&gt;recognition_result&lt;/code&gt;. Each &lt;code&gt;recognition_result&lt;/code&gt; represents a more complete transcript of what the user said. The last &lt;code&gt;recognition_result&lt;/code&gt; has &lt;code&gt;is_final&lt;/code&gt; set to &lt;code&gt;true&lt;/code&gt;.
- * 2.  The next message contains &lt;code&gt;response_id&lt;/code&gt;, &lt;code&gt;query_result&lt;/code&gt; and optionally &lt;code&gt;webhook_status&lt;/code&gt; if a WebHook was called.
+ * The top-level message returned from the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method. Multiple response messages can be returned in order: 1.  If the input was set to streaming audio, the first one or more messages contain &lt;code&gt;recognition_result&lt;/code&gt;. Each &lt;code&gt;recognition_result&lt;/code&gt; represents a more complete transcript of what the user said. The last &lt;code&gt;recognition_result&lt;/code&gt; has &lt;code&gt;is_final&lt;/code&gt; set to &lt;code&gt;true&lt;/code&gt;. 2.  The next message contains &lt;code&gt;response_id&lt;/code&gt;, &lt;code&gt;query_result&lt;/code&gt; and optionally &lt;code&gt;webhook_status&lt;/code&gt; if a WebHook was called.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.StreamingDetectIntentResponse}
@@ -1035,10 +1032,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * The top-level message returned from the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method.
-   * Multiple response messages can be returned in order:
-   * 1.  If the input was set to streaming audio, the first one or more messages contain &lt;code&gt;recognition_result&lt;/code&gt;. Each &lt;code&gt;recognition_result&lt;/code&gt; represents a more complete transcript of what the user said. The last &lt;code&gt;recognition_result&lt;/code&gt; has &lt;code&gt;is_final&lt;/code&gt; set to &lt;code&gt;true&lt;/code&gt;.
-   * 2.  The next message contains &lt;code&gt;response_id&lt;/code&gt;, &lt;code&gt;query_result&lt;/code&gt; and optionally &lt;code&gt;webhook_status&lt;/code&gt; if a WebHook was called.
+   * The top-level message returned from the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method. Multiple response messages can be returned in order: 1.  If the input was set to streaming audio, the first one or more messages contain &lt;code&gt;recognition_result&lt;/code&gt;. Each &lt;code&gt;recognition_result&lt;/code&gt; represents a more complete transcript of what the user said. The last &lt;code&gt;recognition_result&lt;/code&gt; has &lt;code&gt;is_final&lt;/code&gt; set to &lt;code&gt;true&lt;/code&gt;. 2.  The next message contains &lt;code&gt;response_id&lt;/code&gt;, &lt;code&gt;query_result&lt;/code&gt; and optionally &lt;code&gt;webhook_status&lt;/code&gt; if a WebHook was called.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.StreamingDetectIntentResponse}

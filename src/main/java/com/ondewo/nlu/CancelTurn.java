@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Cancels a turn. At least one of &lt;code&gt;response_id&lt;/code&gt; and &lt;code&gt;client_turn_id&lt;/code&gt; must be set; when both
- * are, &lt;code&gt;client_turn_id&lt;/code&gt; is authoritative.
+ * Cancels a turn. At least one of &lt;code&gt;response_id&lt;/code&gt; and &lt;code&gt;client_turn_id&lt;/code&gt; must be set; when both are, &lt;code&gt;client_turn_id&lt;/code&gt; is authoritative.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.CancelTurn}
@@ -450,8 +449,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Cancels a turn. At least one of &lt;code&gt;response_id&lt;/code&gt; and &lt;code&gt;client_turn_id&lt;/code&gt; must be set; when both
-   * are, &lt;code&gt;client_turn_id&lt;/code&gt; is authoritative.
+   * Cancels a turn. At least one of &lt;code&gt;response_id&lt;/code&gt; and &lt;code&gt;client_turn_id&lt;/code&gt; must be set; when both are, &lt;code&gt;client_turn_id&lt;/code&gt; is authoritative.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.CancelTurn}

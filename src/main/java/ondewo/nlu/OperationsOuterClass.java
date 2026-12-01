@@ -21450,10 +21450,7 @@ java.lang.String defaultValue);
   }
   /**
    * <pre>
-   * Describes one docker container started by a remote operation. A single operation may start several
-   * containers sequentially (hardware-check, GPU pre-allocation, build-cache, and one training container
-   * per algorithm), so containers are enumerated by
-   * &lt;a href="index.html#ondewo.nlu.Operations.ListRemoteOperationContainers"&gt;Operations.ListRemoteOperationContainers&lt;/a&gt;.
+   * Describes one docker container started by a remote operation. A single operation may start several containers sequentially (hardware-check, GPU pre-allocation, build-cache, and one training container per algorithm), so containers are enumerated by &lt;a href="index.html#ondewo.nlu.Operations.ListRemoteOperationContainers"&gt;Operations.ListRemoteOperationContainers&lt;/a&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RemoteOperationContainer}
@@ -22610,10 +22607,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * Describes one docker container started by a remote operation. A single operation may start several
-     * containers sequentially (hardware-check, GPU pre-allocation, build-cache, and one training container
-     * per algorithm), so containers are enumerated by
-     * &lt;a href="index.html#ondewo.nlu.Operations.ListRemoteOperationContainers"&gt;Operations.ListRemoteOperationContainers&lt;/a&gt;.
+     * Describes one docker container started by a remote operation. A single operation may start several containers sequentially (hardware-check, GPU pre-allocation, build-cache, and one training container per algorithm), so containers are enumerated by &lt;a href="index.html#ondewo.nlu.Operations.ListRemoteOperationContainers"&gt;Operations.ListRemoteOperationContainers&lt;/a&gt;.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RemoteOperationContainer}

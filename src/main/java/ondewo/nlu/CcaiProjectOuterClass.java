@@ -269,9 +269,7 @@ public final class CcaiProjectOuterClass extends com.google.protobuf.GeneratedFi
    * <pre>
    * Defines the types of CCAI (Call Center AI) services available in the system.
    *
-   * Each service type represents a specific capability or module within the ONDEWO platform
-   * that enables comprehensive call center and customer interaction management. Services can be
-   * composed in workflows and are identified by their type, language code, and provider configuration.
+   * Each service type represents a specific capability or module within the ONDEWO platform that enables comprehensive call center and customer interaction management. Services can be composed in workflows and are identified by their type, language code, and provider configuration.
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.CcaiServiceType}
@@ -21914,8 +21912,7 @@ ondewo.nlu.CcaiProjectOuterClass.CcaiServiceList defaultValue) {
   }
   /**
    * <pre>
-   * Request to delete a CCAI service project
-   * If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
+   * Request to delete a CCAI service project If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.DeleteCcaiProjectRequest}
@@ -22229,8 +22226,7 @@ ondewo.nlu.CcaiProjectOuterClass.CcaiServiceList defaultValue) {
     }
     /**
      * <pre>
-     * Request to delete a CCAI service project
-     * If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
+     * Request to delete a CCAI service project If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.DeleteCcaiProjectRequest}
@@ -22692,8 +22688,7 @@ ondewo.nlu.CcaiProjectOuterClass.CcaiServiceList defaultValue) {
   }
   /**
    * <pre>
-   * Response to delete a CCAI service project
-   * If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
+   * Response to delete a CCAI service project If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.DeleteCcaiProjectResponse}
@@ -23065,8 +23060,7 @@ ondewo.nlu.CcaiProjectOuterClass.CcaiServiceList defaultValue) {
     }
     /**
      * <pre>
-     * Response to delete a CCAI service project
-     * If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
+     * Response to delete a CCAI service project If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.DeleteCcaiProjectResponse}

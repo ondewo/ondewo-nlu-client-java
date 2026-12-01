@@ -3212,8 +3212,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * On complete success: no fields set (empty message).
-   * On partial success/failure: both fields set.
+   * On complete success: no fields set (empty message). On partial success/failure: both fields set.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagPartialSuccess}
@@ -3507,8 +3506,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * On complete success: no fields set (empty message).
-     * On partial success/failure: both fields set.
+     * On complete success: no fields set (empty message). On partial success/failure: both fields set.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagPartialSuccess}
@@ -6103,24 +6101,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Document parser configuration.
    *
-   * Used fields depend on the chunking method of the document.
-   * &lt;ul&gt;
-   * &lt;li&gt;&lt;code&gt;naive&lt;/code&gt;: uses the following fields (all optional)&lt;/li&gt;
-   * &lt;ul&gt;
-   * &lt;li&gt;&lt;code&gt;auto_keywords&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;auto_questions&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;chunk_token_num&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;delimiter&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;html4excel&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;layout_recognize&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;tag_kb_ids&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;task_page_size&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;raptor&lt;/code&gt;&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;graphrag&lt;/code&gt;&lt;/li&gt;
-   * &lt;/ul&gt;
-   * &lt;li&gt;&lt;code&gt;qa&lt;/code&gt;, &lt;code&gt;manual&lt;/code&gt;, &lt;code&gt;paper&lt;/code&gt;, &lt;code&gt;book&lt;/code&gt;, &lt;code&gt;laws&lt;/code&gt;, &lt;code&gt;presentation&lt;/code&gt;: uses only the &lt;code&gt;raptor&lt;/code&gt; field&lt;/li&gt;
-   * &lt;li&gt;&lt;code&gt;table&lt;/code&gt;, &lt;code&gt;picture&lt;/code&gt;, &lt;code&gt;one&lt;/code&gt;, &lt;code&gt;email&lt;/code&gt;: does not use any field (expects empty message)&lt;/li&gt;
-   * &lt;/ul&gt;
+   * Used fields depend on the chunking method of the document. &lt;ul&gt; &lt;li&gt;&lt;code&gt;naive&lt;/code&gt;: uses the following fields (all optional)&lt;/li&gt; &lt;ul&gt; &lt;li&gt;&lt;code&gt;auto_keywords&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;auto_questions&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;chunk_token_num&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;delimiter&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;html4excel&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;layout_recognize&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;tag_kb_ids&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;task_page_size&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;raptor&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;graphrag&lt;/code&gt;&lt;/li&gt; &lt;/ul&gt; &lt;li&gt;&lt;code&gt;qa&lt;/code&gt;, &lt;code&gt;manual&lt;/code&gt;, &lt;code&gt;paper&lt;/code&gt;, &lt;code&gt;book&lt;/code&gt;, &lt;code&gt;laws&lt;/code&gt;, &lt;code&gt;presentation&lt;/code&gt;: uses only the &lt;code&gt;raptor&lt;/code&gt; field&lt;/li&gt; &lt;li&gt;&lt;code&gt;table&lt;/code&gt;, &lt;code&gt;picture&lt;/code&gt;, &lt;code&gt;one&lt;/code&gt;, &lt;code&gt;email&lt;/code&gt;: does not use any field (expects empty message)&lt;/li&gt; &lt;/ul&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagParserConfig}
@@ -6868,24 +6849,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Document parser configuration.
      *
-     * Used fields depend on the chunking method of the document.
-     * &lt;ul&gt;
-     * &lt;li&gt;&lt;code&gt;naive&lt;/code&gt;: uses the following fields (all optional)&lt;/li&gt;
-     * &lt;ul&gt;
-     * &lt;li&gt;&lt;code&gt;auto_keywords&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;auto_questions&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;chunk_token_num&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;delimiter&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;html4excel&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;layout_recognize&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;tag_kb_ids&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;task_page_size&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;raptor&lt;/code&gt;&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;graphrag&lt;/code&gt;&lt;/li&gt;
-     * &lt;/ul&gt;
-     * &lt;li&gt;&lt;code&gt;qa&lt;/code&gt;, &lt;code&gt;manual&lt;/code&gt;, &lt;code&gt;paper&lt;/code&gt;, &lt;code&gt;book&lt;/code&gt;, &lt;code&gt;laws&lt;/code&gt;, &lt;code&gt;presentation&lt;/code&gt;: uses only the &lt;code&gt;raptor&lt;/code&gt; field&lt;/li&gt;
-     * &lt;li&gt;&lt;code&gt;table&lt;/code&gt;, &lt;code&gt;picture&lt;/code&gt;, &lt;code&gt;one&lt;/code&gt;, &lt;code&gt;email&lt;/code&gt;: does not use any field (expects empty message)&lt;/li&gt;
-     * &lt;/ul&gt;
+     * Used fields depend on the chunking method of the document. &lt;ul&gt; &lt;li&gt;&lt;code&gt;naive&lt;/code&gt;: uses the following fields (all optional)&lt;/li&gt; &lt;ul&gt; &lt;li&gt;&lt;code&gt;auto_keywords&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;auto_questions&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;chunk_token_num&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;delimiter&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;html4excel&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;layout_recognize&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;tag_kb_ids&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;task_page_size&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;raptor&lt;/code&gt;&lt;/li&gt; &lt;li&gt;&lt;code&gt;graphrag&lt;/code&gt;&lt;/li&gt; &lt;/ul&gt; &lt;li&gt;&lt;code&gt;qa&lt;/code&gt;, &lt;code&gt;manual&lt;/code&gt;, &lt;code&gt;paper&lt;/code&gt;, &lt;code&gt;book&lt;/code&gt;, &lt;code&gt;laws&lt;/code&gt;, &lt;code&gt;presentation&lt;/code&gt;: uses only the &lt;code&gt;raptor&lt;/code&gt; field&lt;/li&gt; &lt;li&gt;&lt;code&gt;table&lt;/code&gt;, &lt;code&gt;picture&lt;/code&gt;, &lt;code&gt;one&lt;/code&gt;, &lt;code&gt;email&lt;/code&gt;: does not use any field (expects empty message)&lt;/li&gt; &lt;/ul&gt;
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagParserConfig}
@@ -14741,8 +14705,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request message for updating an existing dataset.
-   * The same field constraints as for &lt;code&gt;RagCreateDatasetRequest&lt;/code&gt; apply here.
+   * Request message for updating an existing dataset. The same field constraints as for &lt;code&gt;RagCreateDatasetRequest&lt;/code&gt; apply here.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagUpdateDatasetRequest}
@@ -15623,8 +15586,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request message for updating an existing dataset.
-     * The same field constraints as for &lt;code&gt;RagCreateDatasetRequest&lt;/code&gt; apply here.
+     * Request message for updating an existing dataset. The same field constraints as for &lt;code&gt;RagCreateDatasetRequest&lt;/code&gt; apply here.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagUpdateDatasetRequest}
@@ -18592,7 +18554,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 7 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=605
+     *     See ondewo/nlu/rag.proto;l=582
      * @return Whether the desc field is set.
      */
     @java.lang.Deprecated boolean hasDesc();
@@ -18603,7 +18565,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 7 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=605
+     *     See ondewo/nlu/rag.proto;l=582
      * @return The desc.
      */
     @java.lang.Deprecated boolean getDesc();
@@ -19061,7 +19023,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 7 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=605
+     *     See ondewo/nlu/rag.proto;l=582
      * @return Whether the desc field is set.
      */
     @java.lang.Override
@@ -19075,7 +19037,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 7 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=605
+     *     See ondewo/nlu/rag.proto;l=582
      * @return The desc.
      */
     @java.lang.Override
@@ -20381,7 +20343,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 7 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=605
+       *     See ondewo/nlu/rag.proto;l=582
        * @return Whether the desc field is set.
        */
       @java.lang.Override
@@ -20395,7 +20357,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 7 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=605
+       *     See ondewo/nlu/rag.proto;l=582
        * @return The desc.
        */
       @java.lang.Override
@@ -20409,7 +20371,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 7 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=605
+       *     See ondewo/nlu/rag.proto;l=582
        * @param value The desc to set.
        * @return This builder for chaining.
        */
@@ -20427,7 +20389,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 7 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDatasetsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=605
+       *     See ondewo/nlu/rag.proto;l=582
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearDesc() {
@@ -30834,8 +30796,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * File chunk for streaming downloads.&lt;br&gt;
-   * First chunk contains metadata, subsequent chunks only contain data.
+   * File chunk for streaming downloads.&lt;br&gt; First chunk contains metadata, subsequent chunks only contain data.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagFileChunk}
@@ -31113,8 +31074,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * File chunk for streaming downloads.&lt;br&gt;
-     * First chunk contains metadata, subsequent chunks only contain data.
+     * File chunk for streaming downloads.&lt;br&gt; First chunk contains metadata, subsequent chunks only contain data.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagFileChunk}
@@ -31720,7 +31680,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=880
+     *     See ondewo/nlu/rag.proto;l=856
      * @return Whether the desc field is set.
      */
     @java.lang.Deprecated boolean hasDesc();
@@ -31731,7 +31691,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=880
+     *     See ondewo/nlu/rag.proto;l=856
      * @return The desc.
      */
     @java.lang.Deprecated boolean getDesc();
@@ -32406,7 +32366,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=880
+     *     See ondewo/nlu/rag.proto;l=856
      * @return Whether the desc field is set.
      */
     @java.lang.Override
@@ -32420,7 +32380,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional bool desc = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-     *     See ondewo/nlu/rag.proto;l=880
+     *     See ondewo/nlu/rag.proto;l=856
      * @return The desc.
      */
     @java.lang.Override
@@ -34303,7 +34263,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=880
+       *     See ondewo/nlu/rag.proto;l=856
        * @return Whether the desc field is set.
        */
       @java.lang.Override
@@ -34317,7 +34277,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=880
+       *     See ondewo/nlu/rag.proto;l=856
        * @return The desc.
        */
       @java.lang.Override
@@ -34331,7 +34291,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=880
+       *     See ondewo/nlu/rag.proto;l=856
        * @param value The desc to set.
        * @return This builder for chaining.
        */
@@ -34349,7 +34309,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional bool desc = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagListDocumentsRequest.desc is deprecated.
-       *     See ondewo/nlu/rag.proto;l=880
+       *     See ondewo/nlu/rag.proto;l=856
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearDesc() {
@@ -36616,8 +36576,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Condition to filter document metadata on.
-   * String comparison is always case-insensitive.
+   * Condition to filter document metadata on. String comparison is always case-insensitive.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagMetadataCondition}
@@ -36968,8 +36927,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Condition to filter document metadata on.
-     * String comparison is always case-insensitive.
+     * Condition to filter document metadata on. String comparison is always case-insensitive.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagMetadataCondition}
@@ -41619,8 +41577,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request message for retrieving chunks using vector similarity search.&lt;br&gt;
-   * Supports hybrid search combining vector similarity with keyword matching.
+   * Request message for retrieving chunks using vector similarity search.&lt;br&gt; Supports hybrid search combining vector similarity with keyword matching.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagRetrievalRequest}
@@ -42853,8 +42810,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request message for retrieving chunks using vector similarity search.&lt;br&gt;
-     * Supports hybrid search combining vector similarity with keyword matching.
+     * Request message for retrieving chunks using vector similarity search.&lt;br&gt; Supports hybrid search combining vector similarity with keyword matching.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagRetrievalRequest}
@@ -47084,8 +47040,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Chunk of text extracted from a document.&lt;br&gt;
-   * Chunks are the basic retrieval units used for vector similarity search in RAG.
+   * Chunk of text extracted from a document.&lt;br&gt; Chunks are the basic retrieval units used for vector similarity search in RAG.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagChunk}
@@ -47958,8 +47913,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Chunk of text extracted from a document.&lt;br&gt;
-     * Chunks are the basic retrieval units used for vector similarity search in RAG.
+     * Chunk of text extracted from a document.&lt;br&gt; Chunks are the basic retrieval units used for vector similarity search in RAG.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagChunk}
@@ -62002,17 +61956,9 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * RagCrawler definition.
    *
-   * This object represents a reusable crawler profile that can be run multiple times.
-   * It is modeled after Crawl4AI concepts:
-   * &lt;ul&gt;
-   * &lt;li&gt;seed/sitemap discovery (&lt;code&gt;RagCrawlerSources&lt;/code&gt;)&lt;/li&gt;
-   * &lt;li&gt;URL/domain constraints (&lt;code&gt;RagCrawlerFilters&lt;/code&gt;)&lt;/li&gt;
-   * &lt;li&gt;authentication/session bootstrap (&lt;code&gt;RagCrawlerAuth&lt;/code&gt;, &lt;code&gt;RagCrawlerBrowserConfig&lt;/code&gt;)&lt;/li&gt;
-   * &lt;li&gt;run behavior and extraction output (&lt;code&gt;RagCrawlerConfig&lt;/code&gt;)&lt;/li&gt;
-   * &lt;/ul&gt;
+   * This object represents a reusable crawler profile that can be run multiple times. It is modeled after Crawl4AI concepts: &lt;ul&gt; &lt;li&gt;seed/sitemap discovery (&lt;code&gt;RagCrawlerSources&lt;/code&gt;)&lt;/li&gt; &lt;li&gt;URL/domain constraints (&lt;code&gt;RagCrawlerFilters&lt;/code&gt;)&lt;/li&gt; &lt;li&gt;authentication/session bootstrap (&lt;code&gt;RagCrawlerAuth&lt;/code&gt;, &lt;code&gt;RagCrawlerBrowserConfig&lt;/code&gt;)&lt;/li&gt; &lt;li&gt;run behavior and extraction output (&lt;code&gt;RagCrawlerConfig&lt;/code&gt;)&lt;/li&gt; &lt;/ul&gt;
    *
-   * The same crawler can be executed multiple times; each execution creates
-   * a separate crawler run and result set.
+   * The same crawler can be executed multiple times; each execution creates a separate crawler run and result set.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawler}
@@ -62896,17 +62842,9 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * RagCrawler definition.
      *
-     * This object represents a reusable crawler profile that can be run multiple times.
-     * It is modeled after Crawl4AI concepts:
-     * &lt;ul&gt;
-     * &lt;li&gt;seed/sitemap discovery (&lt;code&gt;RagCrawlerSources&lt;/code&gt;)&lt;/li&gt;
-     * &lt;li&gt;URL/domain constraints (&lt;code&gt;RagCrawlerFilters&lt;/code&gt;)&lt;/li&gt;
-     * &lt;li&gt;authentication/session bootstrap (&lt;code&gt;RagCrawlerAuth&lt;/code&gt;, &lt;code&gt;RagCrawlerBrowserConfig&lt;/code&gt;)&lt;/li&gt;
-     * &lt;li&gt;run behavior and extraction output (&lt;code&gt;RagCrawlerConfig&lt;/code&gt;)&lt;/li&gt;
-     * &lt;/ul&gt;
+     * This object represents a reusable crawler profile that can be run multiple times. It is modeled after Crawl4AI concepts: &lt;ul&gt; &lt;li&gt;seed/sitemap discovery (&lt;code&gt;RagCrawlerSources&lt;/code&gt;)&lt;/li&gt; &lt;li&gt;URL/domain constraints (&lt;code&gt;RagCrawlerFilters&lt;/code&gt;)&lt;/li&gt; &lt;li&gt;authentication/session bootstrap (&lt;code&gt;RagCrawlerAuth&lt;/code&gt;, &lt;code&gt;RagCrawlerBrowserConfig&lt;/code&gt;)&lt;/li&gt; &lt;li&gt;run behavior and extraction output (&lt;code&gt;RagCrawlerConfig&lt;/code&gt;)&lt;/li&gt; &lt;/ul&gt;
      *
-     * The same crawler can be executed multiple times; each execution creates
-     * a separate crawler run and result set.
+     * The same crawler can be executed multiple times; each execution creates a separate crawler run and result set.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawler}
@@ -65100,9 +65038,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Crawl entry points.
    *
-   * Both inputs can be provided at the same time:
-   * - Sitemaps are expanded into a crawl URL list (in discovery order)
-   * - Seed URLs are appended afterwards (in the order provided)
+   * Both inputs can be provided at the same time: - Sitemaps are expanded into a crawl URL list (in discovery order) - Seed URLs are appended afterwards (in the order provided)
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerSources}
@@ -65448,9 +65384,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Crawl entry points.
      *
-     * Both inputs can be provided at the same time:
-     * - Sitemaps are expanded into a crawl URL list (in discovery order)
-     * - Seed URLs are appended afterwards (in the order provided)
+     * Both inputs can be provided at the same time: - Sitemaps are expanded into a crawl URL list (in discovery order) - Seed URLs are appended afterwards (in the order provided)
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerSources}
@@ -66065,7 +65999,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>bool allow_internal_links = 3 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allow_internal_links is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1486
+     *     See ondewo/nlu/rag.proto;l=1445
      * @return The allowInternalLinks.
      */
     @java.lang.Deprecated boolean getAllowInternalLinks();
@@ -66087,7 +66021,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>bool allow_social_media_links = 5 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allow_social_media_links is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1492
+     *     See ondewo/nlu/rag.proto;l=1451
      * @return The allowSocialMediaLinks.
      */
     @java.lang.Deprecated boolean getAllowSocialMediaLinks();
@@ -66181,7 +66115,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @return A list containing the allowedPaths.
      */
     @java.lang.Deprecated java.util.List<java.lang.String>
@@ -66193,7 +66127,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @return The count of allowedPaths.
      */
     @java.lang.Deprecated int getAllowedPathsCount();
@@ -66204,7 +66138,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @param index The index of the element to return.
      * @return The allowedPaths at the given index.
      */
@@ -66216,7 +66150,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @param index The index of the value to return.
      * @return The bytes of the allowedPaths at the given index.
      */
@@ -66230,7 +66164,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @return A list containing the disallowedPaths.
      */
     @java.lang.Deprecated java.util.List<java.lang.String>
@@ -66242,7 +66176,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @return The count of disallowedPaths.
      */
     @java.lang.Deprecated int getDisallowedPathsCount();
@@ -66253,7 +66187,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @param index The index of the element to return.
      * @return The disallowedPaths at the given index.
      */
@@ -66265,7 +66199,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @param index The index of the value to return.
      * @return The bytes of the disallowedPaths at the given index.
      */
@@ -66276,11 +66210,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * URL and domain restrictions.
    *
-   * Filters are evaluated during link discovery/scheduling and help avoid
-   * crawling irrelevant, duplicate, or unsafe sections (auth/logout pages,
-   * marketing subdomains, binary downloads, etc.).
-   * These include domains to be excluded in the sources (e.g. through sitemaps or seed URLs)
-   * and domains to be excluded in the deep crawl or extraction of pages to be crawled.
+   * Filters are evaluated during link discovery/scheduling and help avoid crawling irrelevant, duplicate, or unsafe sections (auth/logout pages, marketing subdomains, binary downloads, etc.). These include domains to be excluded in the sources (e.g. through sitemaps or seed URLs) and domains to be excluded in the deep crawl or extraction of pages to be crawled.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerFilters}
@@ -66451,7 +66381,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>bool allow_internal_links = 3 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allow_internal_links is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1486
+     *     See ondewo/nlu/rag.proto;l=1445
      * @return The allowInternalLinks.
      */
     @java.lang.Override
@@ -66483,7 +66413,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>bool allow_social_media_links = 5 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allow_social_media_links is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1492
+     *     See ondewo/nlu/rag.proto;l=1451
      * @return The allowSocialMediaLinks.
      */
     @java.lang.Override
@@ -66608,7 +66538,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @return A list containing the allowedPaths.
      */
     @java.lang.Deprecated public com.google.protobuf.ProtocolStringList
@@ -66622,7 +66552,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @return The count of allowedPaths.
      */
     @java.lang.Deprecated public int getAllowedPathsCount() {
@@ -66635,7 +66565,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @param index The index of the element to return.
      * @return The allowedPaths at the given index.
      */
@@ -66649,7 +66579,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1501
+     *     See ondewo/nlu/rag.proto;l=1460
      * @param index The index of the value to return.
      * @return The bytes of the allowedPaths at the given index.
      */
@@ -66669,7 +66599,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @return A list containing the disallowedPaths.
      */
     @java.lang.Deprecated public com.google.protobuf.ProtocolStringList
@@ -66683,7 +66613,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @return The count of disallowedPaths.
      */
     @java.lang.Deprecated public int getDisallowedPathsCount() {
@@ -66696,7 +66626,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @param index The index of the element to return.
      * @return The disallowedPaths at the given index.
      */
@@ -66710,7 +66640,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1504
+     *     See ondewo/nlu/rag.proto;l=1463
      * @param index The index of the value to return.
      * @return The bytes of the disallowedPaths at the given index.
      */
@@ -67011,11 +66941,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * URL and domain restrictions.
      *
-     * Filters are evaluated during link discovery/scheduling and help avoid
-     * crawling irrelevant, duplicate, or unsafe sections (auth/logout pages,
-     * marketing subdomains, binary downloads, etc.).
-     * These include domains to be excluded in the sources (e.g. through sitemaps or seed URLs)
-     * and domains to be excluded in the deep crawl or extraction of pages to be crawled.
+     * Filters are evaluated during link discovery/scheduling and help avoid crawling irrelevant, duplicate, or unsafe sections (auth/logout pages, marketing subdomains, binary downloads, etc.). These include domains to be excluded in the sources (e.g. through sitemaps or seed URLs) and domains to be excluded in the deep crawl or extraction of pages to be crawled.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerFilters}
@@ -67605,7 +67531,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>bool allow_internal_links = 3 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allow_internal_links is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1486
+       *     See ondewo/nlu/rag.proto;l=1445
        * @return The allowInternalLinks.
        */
       @java.lang.Override
@@ -67619,7 +67545,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>bool allow_internal_links = 3 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allow_internal_links is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1486
+       *     See ondewo/nlu/rag.proto;l=1445
        * @param value The allowInternalLinks to set.
        * @return This builder for chaining.
        */
@@ -67637,7 +67563,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>bool allow_internal_links = 3 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allow_internal_links is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1486
+       *     See ondewo/nlu/rag.proto;l=1445
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearAllowInternalLinks() {
@@ -67699,7 +67625,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>bool allow_social_media_links = 5 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allow_social_media_links is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1492
+       *     See ondewo/nlu/rag.proto;l=1451
        * @return The allowSocialMediaLinks.
        */
       @java.lang.Override
@@ -67713,7 +67639,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>bool allow_social_media_links = 5 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allow_social_media_links is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1492
+       *     See ondewo/nlu/rag.proto;l=1451
        * @param value The allowSocialMediaLinks to set.
        * @return This builder for chaining.
        */
@@ -67731,7 +67657,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>bool allow_social_media_links = 5 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allow_social_media_links is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1492
+       *     See ondewo/nlu/rag.proto;l=1451
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearAllowSocialMediaLinks() {
@@ -68050,7 +67976,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @return A list containing the allowedPaths.
        */
       @java.lang.Deprecated public com.google.protobuf.ProtocolStringList
@@ -68065,7 +67991,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @return The count of allowedPaths.
        */
       @java.lang.Deprecated public int getAllowedPathsCount() {
@@ -68078,7 +68004,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @param index The index of the element to return.
        * @return The allowedPaths at the given index.
        */
@@ -68092,7 +68018,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @param index The index of the value to return.
        * @return The bytes of the allowedPaths at the given index.
        */
@@ -68107,7 +68033,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @param index The index to set the value at.
        * @param value The allowedPaths to set.
        * @return This builder for chaining.
@@ -68128,7 +68054,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @param value The allowedPaths to add.
        * @return This builder for chaining.
        */
@@ -68148,7 +68074,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @param values The allowedPaths to add.
        * @return This builder for chaining.
        */
@@ -68168,7 +68094,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearAllowedPaths() {
@@ -68185,7 +68111,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string allowed_paths = 8 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.allowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1501
+       *     See ondewo/nlu/rag.proto;l=1460
        * @param value The bytes of the allowedPaths to add.
        * @return This builder for chaining.
        */
@@ -68215,7 +68141,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @return A list containing the disallowedPaths.
        */
       @java.lang.Deprecated public com.google.protobuf.ProtocolStringList
@@ -68230,7 +68156,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @return The count of disallowedPaths.
        */
       @java.lang.Deprecated public int getDisallowedPathsCount() {
@@ -68243,7 +68169,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @param index The index of the element to return.
        * @return The disallowedPaths at the given index.
        */
@@ -68257,7 +68183,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @param index The index of the value to return.
        * @return The bytes of the disallowedPaths at the given index.
        */
@@ -68272,7 +68198,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @param index The index to set the value at.
        * @param value The disallowedPaths to set.
        * @return This builder for chaining.
@@ -68293,7 +68219,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @param value The disallowedPaths to add.
        * @return This builder for chaining.
        */
@@ -68313,7 +68239,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @param values The disallowedPaths to add.
        * @return This builder for chaining.
        */
@@ -68333,7 +68259,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearDisallowedPaths() {
@@ -68350,7 +68276,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>repeated string disallowed_paths = 9 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerFilters.disallowed_paths is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1504
+       *     See ondewo/nlu/rag.proto;l=1463
        * @param value The bytes of the disallowedPaths to add.
        * @return This builder for chaining.
        */
@@ -69973,8 +69899,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Authentication configuration.
    *
-   * Supports both browser/form login and HTTP auth patterns used by Crawl4AI pipelines when crawling protected content.
-   * HTTP Auth is used on all pages of the sources, while html_auth is a separate authentication flow used in the beginning of the crawl to extract the cookies. This is done through a login screen. If HTTP Auth is set, this would ALSO be used on the HTML auth page.
+   * Supports both browser/form login and HTTP auth patterns used by Crawl4AI pipelines when crawling protected content. HTTP Auth is used on all pages of the sources, while html_auth is a separate authentication flow used in the beginning of the crawl to extract the cookies. This is done through a login screen. If HTTP Auth is set, this would ALSO be used on the HTML auth page.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerAuth}
@@ -70281,8 +70206,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Authentication configuration.
      *
-     * Supports both browser/form login and HTTP auth patterns used by Crawl4AI pipelines when crawling protected content.
-     * HTTP Auth is used on all pages of the sources, while html_auth is a separate authentication flow used in the beginning of the crawl to extract the cookies. This is done through a login screen. If HTTP Auth is set, this would ALSO be used on the HTML auth page.
+     * Supports both browser/form login and HTTP auth patterns used by Crawl4AI pipelines when crawling protected content. HTTP Auth is used on all pages of the sources, while html_auth is a separate authentication flow used in the beginning of the crawl to extract the cookies. This is done through a login screen. If HTTP Auth is set, this would ALSO be used on the HTML auth page.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerAuth}
@@ -70989,8 +70913,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Form/HTML login configuration.
    *
-   * Selector types and selector strings identify login form fields in the page
-   * DOM. Credentials are then filled before form submission.
+   * Selector types and selector strings identify login form fields in the page DOM. Credentials are then filled before form submission.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerHtmlAuth}
@@ -71589,8 +71512,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Form/HTML login configuration.
      *
-     * Selector types and selector strings identify login form fields in the page
-     * DOM. Credentials are then filled before form submission.
+     * Selector types and selector strings identify login form fields in the page DOM. Credentials are then filled before form submission.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerHtmlAuth}
@@ -73426,9 +73348,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Browser runtime configuration.
    *
-   * This block maps closely to Crawl4AI BrowserConfig and controls browser
-   * process setup (engine, headless mode, viewport, context, proxy, cookies,
-   * user-agent behavior, and launch arguments).
+   * This block maps closely to Crawl4AI BrowserConfig and controls browser process setup (engine, headless mode, viewport, context, proxy, cookies, user-agent behavior, and launch arguments).
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerBrowserConfig}
@@ -73867,9 +73787,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Browser runtime configuration.
      *
-     * This block maps closely to Crawl4AI BrowserConfig and controls browser
-     * process setup (engine, headless mode, viewport, context, proxy, cookies,
-     * user-agent behavior, and launch arguments).
+     * This block maps closely to Crawl4AI BrowserConfig and controls browser process setup (engine, headless mode, viewport, context, proxy, cookies, user-agent behavior, and launch arguments).
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerBrowserConfig}
@@ -76584,8 +76502,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Crawl run behavior.
    *
-   * This block controls scheduling, traversal, extraction outputs, retries,
-   * diagnostics capture, and deep crawling options for each crawler run.
+   * This block controls scheduling, traversal, extraction outputs, retries, diagnostics capture, and deep crawling options for each crawler run.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerConfig}
@@ -77097,8 +77014,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Crawl run behavior.
      *
-     * This block controls scheduling, traversal, extraction outputs, retries,
-     * diagnostics capture, and deep crawling options for each crawler run.
+     * This block controls scheduling, traversal, extraction outputs, retries, diagnostics capture, and deep crawling options for each crawler run.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerConfig}
@@ -78306,7 +78222,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>int32 max_pages = 4 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerDeepCrawlerConfig.max_pages is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1692
+     *     See ondewo/nlu/rag.proto;l=1646
      * @return The maxPages.
      */
     @java.lang.Deprecated int getMaxPages();
@@ -78483,7 +78399,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * <code>int32 max_pages = 4 [deprecated = true];</code>
      * @deprecated ondewo.nlu.RagCrawlerDeepCrawlerConfig.max_pages is deprecated.
-     *     See ondewo/nlu/rag.proto;l=1692
+     *     See ondewo/nlu/rag.proto;l=1646
      * @return The maxPages.
      */
     @java.lang.Override
@@ -79190,7 +79106,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>int32 max_pages = 4 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerDeepCrawlerConfig.max_pages is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1692
+       *     See ondewo/nlu/rag.proto;l=1646
        * @return The maxPages.
        */
       @java.lang.Override
@@ -79204,7 +79120,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>int32 max_pages = 4 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerDeepCrawlerConfig.max_pages is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1692
+       *     See ondewo/nlu/rag.proto;l=1646
        * @param value The maxPages to set.
        * @return This builder for chaining.
        */
@@ -79222,7 +79138,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
        *
        * <code>int32 max_pages = 4 [deprecated = true];</code>
        * @deprecated ondewo.nlu.RagCrawlerDeepCrawlerConfig.max_pages is deprecated.
-       *     See ondewo/nlu/rag.proto;l=1692
+       *     See ondewo/nlu/rag.proto;l=1646
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearMaxPages() {
@@ -79665,8 +79581,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Structured output configuration.
    *
-   * Use this block to define result payload shape and metadata behavior,
-   * similar to Crawl4AI markdown/output-generation toggles.
+   * Use this block to define result payload shape and metadata behavior, similar to Crawl4AI markdown/output-generation toggles.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerResultsConfig}
@@ -80172,8 +80087,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Structured output configuration.
      *
-     * Use this block to define result payload shape and metadata behavior,
-     * similar to Crawl4AI markdown/output-generation toggles.
+     * Use this block to define result payload shape and metadata behavior, similar to Crawl4AI markdown/output-generation toggles.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerResultsConfig}
@@ -85858,8 +85772,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    *
    * A page is reused from the most recent completed run of the same crawler when its sitemap/ &lt;code&gt;&amp;lt;lastmod&amp;gt;&lt;/code&gt; is not newer than the &lt;code&gt;page_last_updated_date&lt;/code&gt; of the copy that run holds. A reused page is part of the new run exactly like a freshly fetched one; only &lt;code&gt;RagCrawlerResult.last_crawled_date&lt;/code&gt; still reports when its content was actually fetched.
    *
-   * A page is always fetched when any of the following holds: its sitemap entry carries no &lt;code&gt;&amp;lt;lastmod&amp;gt;&lt;/code&gt;; the most recent completed run did not contain it; there is no completed previous
-   * run; the crawler configuration changed since that run; or &lt;code&gt;max_age_days&lt;/code&gt; has elapsed.
+   * A page is always fetched when any of the following holds: its sitemap entry carries no &lt;code&gt;&amp;lt;lastmod&amp;gt;&lt;/code&gt;; the most recent completed run did not contain it; there is no completed previous run; the crawler configuration changed since that run; or &lt;code&gt;max_age_days&lt;/code&gt; has elapsed.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerIncrementalConfig}
@@ -86130,8 +86043,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      *
      * A page is reused from the most recent completed run of the same crawler when its sitemap/ &lt;code&gt;&amp;lt;lastmod&amp;gt;&lt;/code&gt; is not newer than the &lt;code&gt;page_last_updated_date&lt;/code&gt; of the copy that run holds. A reused page is part of the new run exactly like a freshly fetched one; only &lt;code&gt;RagCrawlerResult.last_crawled_date&lt;/code&gt; still reports when its content was actually fetched.
      *
-     * A page is always fetched when any of the following holds: its sitemap entry carries no &lt;code&gt;&amp;lt;lastmod&amp;gt;&lt;/code&gt;; the most recent completed run did not contain it; there is no completed previous
-     * run; the crawler configuration changed since that run; or &lt;code&gt;max_age_days&lt;/code&gt; has elapsed.
+     * A page is always fetched when any of the following holds: its sitemap entry carries no &lt;code&gt;&amp;lt;lastmod&amp;gt;&lt;/code&gt;; the most recent completed run did not contain it; there is no completed previous run; the crawler configuration changed since that run; or &lt;code&gt;max_age_days&lt;/code&gt; has elapsed.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerIncrementalConfig}
@@ -88519,8 +88431,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Crawler result entity.
    *
-   * Each result corresponds to one crawled URL in a crawler run and includes
-   * extracted content, metadata, diagnostics, and optional binary artifacts.
+   * Each result corresponds to one crawled URL in a crawler run and includes extracted content, metadata, diagnostics, and optional binary artifacts.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagCrawlerResult}
@@ -89178,8 +89089,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Crawler result entity.
      *
-     * Each result corresponds to one crawled URL in a crawler run and includes
-     * extracted content, metadata, diagnostics, and optional binary artifacts.
+     * Each result corresponds to one crawled URL in a crawler run and includes extracted content, metadata, diagnostics, and optional binary artifacts.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagCrawlerResult}
@@ -90607,8 +90517,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Request message for running a crawler.
    *
-   * This starts a long-running operation and returns immediately.
-   * Clients should poll operation status via &lt;code&gt;RagGetCrawlerRun&lt;/code&gt;.
+   * This starts a long-running operation and returns immediately. Clients should poll operation status via &lt;code&gt;RagGetCrawlerRun&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagStartCrawlerRequest}
@@ -90984,8 +90893,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Request message for running a crawler.
      *
-     * This starts a long-running operation and returns immediately.
-     * Clients should poll operation status via &lt;code&gt;RagGetCrawlerRun&lt;/code&gt;.
+     * This starts a long-running operation and returns immediately. Clients should poll operation status via &lt;code&gt;RagGetCrawlerRun&lt;/code&gt;.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagStartCrawlerRequest}
@@ -95427,9 +95335,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Request message for deleting crawler runs.
    *
-   * Deletion candidates are the union of:
-   * - explicit run names in &lt;code&gt;crawler_run_names&lt;/code&gt;
-   * - all runs belonging to crawlers listed in &lt;code&gt;crawler_names&lt;/code&gt;
+   * Deletion candidates are the union of: - explicit run names in &lt;code&gt;crawler_run_names&lt;/code&gt; - all runs belonging to crawlers listed in &lt;code&gt;crawler_names&lt;/code&gt;
    *
    * If both lists are empty, the call is a no-op.
    * </pre>
@@ -95899,9 +95805,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Request message for deleting crawler runs.
      *
-     * Deletion candidates are the union of:
-     * - explicit run names in &lt;code&gt;crawler_run_names&lt;/code&gt;
-     * - all runs belonging to crawlers listed in &lt;code&gt;crawler_names&lt;/code&gt;
+     * Deletion candidates are the union of: - explicit run names in &lt;code&gt;crawler_run_names&lt;/code&gt; - all runs belonging to crawlers listed in &lt;code&gt;crawler_names&lt;/code&gt;
      *
      * If both lists are empty, the call is a no-op.
      * </pre>
@@ -99329,14 +99233,9 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
    * <pre>
    * Request message for getting crawler results of a crawler run.
    *
-   * Results are returned in pages. Request the first page with an empty
-   * &lt;code&gt;page_token&lt;/code&gt;, then continue with each response &lt;code&gt;next_page_token&lt;/code&gt;.
+   * Results are returned in pages. Request the first page with an empty &lt;code&gt;page_token&lt;/code&gt;, then continue with each response &lt;code&gt;next_page_token&lt;/code&gt;.
    *
-   * Example:
-   * &lt;pre&gt;&lt;code&gt;RagGetCrawlerResults(run_name, page_token="")
-   * -&gt; next_page_token="..."
-   * RagGetCrawlerResults(run_name, page_token="...")
-   * &lt;/code&gt;&lt;/pre&gt;
+   * Example: &lt;pre&gt;&lt;code&gt;RagGetCrawlerResults(run_name, page_token="")&amp;#10;-&gt; next_page_token="..."&amp;#10;RagGetCrawlerResults(run_name, page_token="...")&amp;#10;&lt;/code&gt;&lt;/pre&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagGetCrawlerResultsRequest}
@@ -100028,14 +99927,9 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
      * <pre>
      * Request message for getting crawler results of a crawler run.
      *
-     * Results are returned in pages. Request the first page with an empty
-     * &lt;code&gt;page_token&lt;/code&gt;, then continue with each response &lt;code&gt;next_page_token&lt;/code&gt;.
+     * Results are returned in pages. Request the first page with an empty &lt;code&gt;page_token&lt;/code&gt;, then continue with each response &lt;code&gt;next_page_token&lt;/code&gt;.
      *
-     * Example:
-     * &lt;pre&gt;&lt;code&gt;RagGetCrawlerResults(run_name, page_token="")
-     * -&gt; next_page_token="..."
-     * RagGetCrawlerResults(run_name, page_token="...")
-     * &lt;/code&gt;&lt;/pre&gt;
+     * Example: &lt;pre&gt;&lt;code&gt;RagGetCrawlerResults(run_name, page_token="")&amp;#10;-&gt; next_page_token="..."&amp;#10;RagGetCrawlerResults(run_name, page_token="...")&amp;#10;&lt;/code&gt;&lt;/pre&gt;
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagGetCrawlerResultsRequest}
@@ -103964,8 +103858,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request message for adding crawler output to one or more datasets.&lt;br&gt;
-   * Either &lt;code&gt;crawler_names&lt;/code&gt; or &lt;code&gt;crawler_result_names&lt;/code&gt; (or both) must be provided.
+   * Request message for adding crawler output to one or more datasets.&lt;br&gt; Either &lt;code&gt;crawler_names&lt;/code&gt; or &lt;code&gt;crawler_result_names&lt;/code&gt; (or both) must be provided.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagAddCrawlerResultsToDatasetsRequest}
@@ -104507,8 +104400,7 @@ public final class Rag extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request message for adding crawler output to one or more datasets.&lt;br&gt;
-     * Either &lt;code&gt;crawler_names&lt;/code&gt; or &lt;code&gt;crawler_result_names&lt;/code&gt; (or both) must be provided.
+     * Request message for adding crawler output to one or more datasets.&lt;br&gt; Either &lt;code&gt;crawler_names&lt;/code&gt; or &lt;code&gt;crawler_result_names&lt;/code&gt; (or both) must be provided.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagAddCrawlerResultsToDatasetsRequest}

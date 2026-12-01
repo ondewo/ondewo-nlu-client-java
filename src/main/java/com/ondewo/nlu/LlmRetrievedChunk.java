@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * One retrieved RAG chunk surfaced during an LLM call. Mirrors the five-field
- * chunk already emitted into &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; (Struct) plus
- * a typed &lt;code&gt;rank&lt;/code&gt;.
+ * One retrieved RAG chunk surfaced during an LLM call. Mirrors the five-field chunk already emitted into &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; (Struct) plus a typed &lt;code&gt;rank&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmRetrievedChunk}
@@ -493,9 +491,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * One retrieved RAG chunk surfaced during an LLM call. Mirrors the five-field
-   * chunk already emitted into &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; (Struct) plus
-   * a typed &lt;code&gt;rank&lt;/code&gt;.
+   * One retrieved RAG chunk surfaced during an LLM call. Mirrors the five-field chunk already emitted into &lt;code&gt;outputs.retrieved_chunks&lt;/code&gt; (Struct) plus a typed &lt;code&gt;rank&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmRetrievedChunk}

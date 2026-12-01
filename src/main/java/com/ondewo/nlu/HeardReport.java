@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Reports what the user heard of a turn's answer. At least one of &lt;code&gt;response_id&lt;/code&gt; and
- * &lt;code&gt;client_turn_id&lt;/code&gt; must be set. The server keeps the report with the highest &lt;code&gt;revision&lt;/code&gt; per
- * turn and ignores a lower or equal one.
+ * Reports what the user heard of a turn's answer. At least one of &lt;code&gt;response_id&lt;/code&gt; and &lt;code&gt;client_turn_id&lt;/code&gt; must be set. The server keeps the report with the highest &lt;code&gt;revision&lt;/code&gt; per turn and ignores a lower or equal one.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.HeardReport}
@@ -532,9 +530,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Reports what the user heard of a turn's answer. At least one of &lt;code&gt;response_id&lt;/code&gt; and
-   * &lt;code&gt;client_turn_id&lt;/code&gt; must be set. The server keeps the report with the highest &lt;code&gt;revision&lt;/code&gt; per
-   * turn and ignores a lower or equal one.
+   * Reports what the user heard of a turn's answer. At least one of &lt;code&gt;response_id&lt;/code&gt; and &lt;code&gt;client_turn_id&lt;/code&gt; must be set. The server keeps the report with the highest &lt;code&gt;revision&lt;/code&gt; per turn and ignores a lower or equal one.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.HeardReport}

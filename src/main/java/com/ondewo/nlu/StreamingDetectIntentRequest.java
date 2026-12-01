@@ -7,10 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * The top-level message sent by the client to the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method.
- * Multiple request messages should be sent in order:
- * 1.  The first message must contain &lt;code&gt;session&lt;/code&gt;, &lt;code&gt;query_input&lt;/code&gt; plus optionally &lt;code&gt;query_params&lt;/code&gt; and/or &lt;code&gt;single_utterance&lt;/code&gt;. The message must not contain &lt;code&gt;input_audio&lt;/code&gt;.
- * 2.  If &lt;code&gt;query_input&lt;/code&gt; was set to a streaming input audio config, all subsequent messages must contain only &lt;code&gt;input_audio&lt;/code&gt;. Otherwise, finish the request stream.
+ * The top-level message sent by the client to the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method. Multiple request messages should be sent in order: 1.  The first message must contain &lt;code&gt;session&lt;/code&gt;, &lt;code&gt;query_input&lt;/code&gt; plus optionally &lt;code&gt;query_params&lt;/code&gt; and/or &lt;code&gt;single_utterance&lt;/code&gt;. The message must not contain &lt;code&gt;input_audio&lt;/code&gt;. 2.  If &lt;code&gt;query_input&lt;/code&gt; was set to a streaming input audio config, all subsequent messages must contain only &lt;code&gt;input_audio&lt;/code&gt;. Otherwise, finish the request stream.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.StreamingDetectIntentRequest}
@@ -592,10 +589,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * The top-level message sent by the client to the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method.
-   * Multiple request messages should be sent in order:
-   * 1.  The first message must contain &lt;code&gt;session&lt;/code&gt;, &lt;code&gt;query_input&lt;/code&gt; plus optionally &lt;code&gt;query_params&lt;/code&gt; and/or &lt;code&gt;single_utterance&lt;/code&gt;. The message must not contain &lt;code&gt;input_audio&lt;/code&gt;.
-   * 2.  If &lt;code&gt;query_input&lt;/code&gt; was set to a streaming input audio config, all subsequent messages must contain only &lt;code&gt;input_audio&lt;/code&gt;. Otherwise, finish the request stream.
+   * The top-level message sent by the client to the &lt;code&gt;StreamingDetectIntent&lt;/code&gt; method. Multiple request messages should be sent in order: 1.  The first message must contain &lt;code&gt;session&lt;/code&gt;, &lt;code&gt;query_input&lt;/code&gt; plus optionally &lt;code&gt;query_params&lt;/code&gt; and/or &lt;code&gt;single_utterance&lt;/code&gt;. The message must not contain &lt;code&gt;input_audio&lt;/code&gt;. 2.  If &lt;code&gt;query_input&lt;/code&gt; was set to a streaming input audio config, all subsequent messages must contain only &lt;code&gt;input_audio&lt;/code&gt;. Otherwise, finish the request stream.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.StreamingDetectIntentRequest}

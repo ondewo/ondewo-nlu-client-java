@@ -58,8 +58,7 @@ private static final long serialVersionUID = 0L;
 
   /**
    * <pre>
-   * Represents the options for views of a session_review.
-   * A session_review can be a sizable object. Therefore, we provide a resource view that does not return all data
+   * Represents the options for views of a session_review. A session_review can be a sizable object. Therefore, we provide a resource view that does not return all data
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.SessionReview.View}

@@ -4,33 +4,11 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
  * <pre>
- * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
- * processes themselves (every worker of every replica), the output of the docker containers that remote
- * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
- * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
- * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
- * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
- * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
- * already removed, and of a server process that already exited, stay readable until retention or
- * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
- * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
- * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
- * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
- * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
- * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
- * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
- * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
- * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
- * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
- * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
- * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
- * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
- * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
- * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
- * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
- * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
- * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
- * was revoked or the credential expired.&lt;/p&gt;
+ * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+ * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+ * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+ * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+ * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
  * </pre>
  */
 @io.grpc.stub.annotations.GrpcGenerated
@@ -288,33 +266,11 @@ public final class LogsGrpc {
 
   /**
    * <pre>
-   * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
-   * processes themselves (every worker of every replica), the output of the docker containers that remote
-   * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
-   * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
-   * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
-   * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
-   * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
-   * already removed, and of a server process that already exited, stay readable until retention or
-   * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
-   * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
-   * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
-   * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
-   * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
-   * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
-   * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
-   * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
-   * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
-   * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
-   * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
-   * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
-   * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
-   * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
-   * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
-   * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
-   * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
-   * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
-   * was revoked or the credential expired.&lt;/p&gt;
+   * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+   * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+   * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+   * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+   * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
    * </pre>
    */
   public interface AsyncService {
@@ -464,33 +420,11 @@ public final class LogsGrpc {
   /**
    * Base class for the server implementation of the service Logs.
    * <pre>
-   * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
-   * processes themselves (every worker of every replica), the output of the docker containers that remote
-   * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
-   * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
-   * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
-   * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
-   * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
-   * already removed, and of a server process that already exited, stay readable until retention or
-   * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
-   * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
-   * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
-   * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
-   * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
-   * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
-   * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
-   * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
-   * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
-   * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
-   * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
-   * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
-   * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
-   * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
-   * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
-   * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
-   * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
-   * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
-   * was revoked or the credential expired.&lt;/p&gt;
+   * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+   * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+   * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+   * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+   * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
    * </pre>
    */
   public static abstract class LogsImplBase
@@ -504,33 +438,11 @@ public final class LogsGrpc {
   /**
    * A stub to allow clients to do asynchronous rpc calls to service Logs.
    * <pre>
-   * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
-   * processes themselves (every worker of every replica), the output of the docker containers that remote
-   * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
-   * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
-   * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
-   * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
-   * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
-   * already removed, and of a server process that already exited, stay readable until retention or
-   * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
-   * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
-   * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
-   * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
-   * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
-   * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
-   * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
-   * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
-   * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
-   * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
-   * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
-   * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
-   * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
-   * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
-   * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
-   * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
-   * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
-   * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
-   * was revoked or the credential expired.&lt;/p&gt;
+   * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+   * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+   * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+   * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+   * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
    * </pre>
    */
   public static final class LogsStub
@@ -697,33 +609,11 @@ public final class LogsGrpc {
   /**
    * A stub to allow clients to do synchronous rpc calls to service Logs.
    * <pre>
-   * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
-   * processes themselves (every worker of every replica), the output of the docker containers that remote
-   * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
-   * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
-   * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
-   * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
-   * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
-   * already removed, and of a server process that already exited, stay readable until retention or
-   * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
-   * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
-   * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
-   * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
-   * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
-   * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
-   * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
-   * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
-   * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
-   * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
-   * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
-   * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
-   * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
-   * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
-   * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
-   * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
-   * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
-   * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
-   * was revoked or the credential expired.&lt;/p&gt;
+   * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+   * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+   * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+   * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+   * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
    * </pre>
    */
   public static final class LogsBlockingV2Stub
@@ -888,33 +778,11 @@ public final class LogsGrpc {
   /**
    * A stub to allow clients to do limited synchronous rpc calls to service Logs.
    * <pre>
-   * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
-   * processes themselves (every worker of every replica), the output of the docker containers that remote
-   * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
-   * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
-   * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
-   * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
-   * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
-   * already removed, and of a server process that already exited, stay readable until retention or
-   * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
-   * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
-   * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
-   * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
-   * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
-   * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
-   * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
-   * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
-   * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
-   * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
-   * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
-   * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
-   * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
-   * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
-   * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
-   * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
-   * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
-   * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
-   * was revoked or the credential expired.&lt;/p&gt;
+   * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+   * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+   * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+   * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+   * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
    * </pre>
    */
   public static final class LogsBlockingStub
@@ -1077,33 +945,11 @@ public final class LogsGrpc {
   /**
    * A stub to allow clients to do ListenableFuture-style rpc calls to service Logs.
    * <pre>
-   * &lt;p&gt;Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server
-   * processes themselves (every worker of every replica), the output of the docker containers that remote
-   * operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal /
-   * re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation).
-   * Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking
-   * optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.&lt;/p&gt;
-   * &lt;p&gt;Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was
-   * already removed, and of a server process that already exited, stay readable until retention or
-   * &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.&lt;/p&gt;
-   * &lt;p&gt;&lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a
-   * redaction rule added later also applies to entries captured before it.&lt;/p&gt;
-   * &lt;p&gt;Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter,
-   * cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field);
-   * &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read;
-   * &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or
-   * exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;)
-   * or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential;
-   * &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.&lt;/p&gt;
-   * &lt;p&gt;Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC
-   * or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to
-   * &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only
-   * the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;,
-   * granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out
-   * and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires
-   * &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running
-   * &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access
-   * was revoked or the credential expired.&lt;/p&gt;
+   * Reads, follows, exports and erases the logs ONDEWO CAI captures: the log records of the CAI gRPC server processes themselves (every worker of every replica), the output of the docker containers that remote operations run (build cache, training, RAG crawl, LLM evaluation and simulation, RAGFlow upload / removal / re-parse) and of the short-lived helper containers that prepare them (hardware check, GPU pre-allocation). Long-running operations that run inside a CAI worker (agent export, import, restore, re-index, ranking optimization) are covered too: the server records they emit carry the operation&amp;apos;s name.
+   * Entries are served from the CAI database, not from the docker daemon, so the logs of a container that was already removed, and of a server process that already exited, stay readable until retention or &lt;code&gt;DeleteLogs&lt;/code&gt; removes them.
+   * &lt;b&gt;Secrets are redacted server-side&lt;/b&gt; when an entry is captured and again when it is read, so a redaction rule added later also applies to entries captured before it.
+   * Errors are reported as gRPC status codes: &lt;code&gt;INVALID_ARGUMENT&lt;/code&gt; for a malformed name, filter, cursor, &lt;code&gt;resume_token&lt;/code&gt;, &lt;code&gt;page_token&lt;/code&gt; or &lt;code&gt;field_mask&lt;/code&gt; (each naming the field); &lt;code&gt;NOT_FOUND&lt;/code&gt; for an unknown log stream or operation, and for one the caller may not read; &lt;code&gt;RESOURCE_EXHAUSTED&lt;/code&gt; when the server process already serves its maximum of concurrent streams or exports; &lt;code&gt;UNAVAILABLE&lt;/code&gt; when the logs API is disabled (&lt;code&gt;ONDEWO_NLU_CAI_LOG_API_ENABLED&lt;/code&gt;) or the database cannot be reached; &lt;code&gt;UNAUTHENTICATED&lt;/code&gt; without a valid credential; &lt;code&gt;PERMISSION_DENIED&lt;/code&gt; when the caller may read no logs at all.
+   * Authorization: entries that belong to no project (the server&amp;apos;s own records outside any project RPC or operation) require the server permission &lt;code&gt;ServerPermission.Logs.ReadServerLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; by default; a caller holding it reads every entry. Without it a caller reads only the entries tagged with a project in which it holds &lt;code&gt;ProjectPermission.Logs.ReadProjectLogs&lt;/code&gt;, granted to &lt;code&gt;PROJECT_DEVELOPER&lt;/code&gt; and above by default; entries of other projects are filtered out and are never reported as existing. &lt;code&gt;DeleteLogs&lt;/code&gt; requires &lt;code&gt;ServerPermission.Logs.DeleteLogs&lt;/code&gt;, granted to &lt;code&gt;SERVER_ADMIN&lt;/code&gt; only. A long-running &lt;code&gt;StreamLogs&lt;/code&gt; or &lt;code&gt;ExportLogs&lt;/code&gt; re-checks the caller periodically and ends when the access was revoked or the credential expired.
    * </pre>
    */
   public static final class LogsFutureStub

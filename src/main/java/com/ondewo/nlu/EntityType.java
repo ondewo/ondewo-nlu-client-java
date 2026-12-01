@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Represents an entity type.
- * Entity types serve as a tool for extracting parameter values from natural
- * language queries.
+ * Represents an entity type. Entity types serve as a tool for extracting parameter values from natural language queries.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.EntityType}
@@ -358,9 +356,7 @@ private static final long serialVersionUID = 0L;
 
   /**
    * <pre>
-   * Represents different entity type expansion modes. Automated expansion
-   * allows an agent to recognize values that have not been explicitly listed in
-   * the entity (for example, new kinds of shopping list items).
+   * Represents different entity type expansion modes. Automated expansion allows an agent to recognize values that have not been explicitly listed in the entity (for example, new kinds of shopping list items).
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.EntityType.AutoExpansionMode}
@@ -4106,9 +4102,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Represents an entity type.
-   * Entity types serve as a tool for extracting parameter values from natural
-   * language queries.
+   * Represents an entity type. Entity types serve as a tool for extracting parameter values from natural language queries.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.EntityType}

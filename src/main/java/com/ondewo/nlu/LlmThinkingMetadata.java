@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Thinking / reasoning block emitted by the model (e.g. Anthropic extended thinking,
- * OpenAI o-series reasoning).
+ * Thinking / reasoning block emitted by the model (e.g. Anthropic extended thinking, OpenAI o-series reasoning).
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmThinkingMetadata}
@@ -454,8 +453,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Thinking / reasoning block emitted by the model (e.g. Anthropic extended thinking,
-   * OpenAI o-series reasoning).
+   * Thinking / reasoning block emitted by the model (e.g. Anthropic extended thinking, OpenAI o-series reasoning).
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmThinkingMetadata}

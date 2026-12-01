@@ -1929,12 +1929,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * The metric an A/B rollout optimizes when comparing each variant against the
-   * control. Each value maps to a quantity already produced by the per-variant
-   * results rollup (see GetAbExperimentResults). Higher-is-better vs.
-   * lower-is-better is implied by the metric (e.g. PASS_RATE / CRITERION_SCORE /
-   * SAFETY_SCORE are higher-is-better; ERROR_RATE / MEAN_LATENCY are
-   * lower-is-better) and applied server-side when picking the winner.
+   * The metric an A/B rollout optimizes when comparing each variant against the control. Each value maps to a quantity already produced by the per-variant results rollup (see GetAbExperimentResults). Higher-is-better vs. lower-is-better is implied by the metric (e.g. PASS_RATE / CRITERION_SCORE / SAFETY_SCORE are higher-is-better; ERROR_RATE / MEAN_LATENCY are lower-is-better) and applied server-side when picking the winner.
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.LlmEvaluationAbOptimizeMetric}
@@ -29683,8 +29678,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListDatasets. All fields are optional; multiple fields
-   * set at the same time are combined via logical AND.
+   * Filter conditions for ListDatasets. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationDatasetFilter}
@@ -30049,8 +30043,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListDatasets. All fields are optional; multiple fields
-     * set at the same time are combined via logical AND.
+     * Filter conditions for ListDatasets. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationDatasetFilter}
@@ -40524,8 +40517,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListExamples. All fields are optional; multiple fields
-   * set at the same time are combined via logical AND.
+   * Filter conditions for ListExamples. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationExampleFilter}
@@ -40781,8 +40773,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListExamples. All fields are optional; multiple fields
-     * set at the same time are combined via logical AND.
+     * Filter conditions for ListExamples. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationExampleFilter}
@@ -51100,8 +51091,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListExperiments. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListExperiments. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationExperimentFilter}
@@ -51609,8 +51599,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListExperiments. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListExperiments. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationExperimentFilter}
@@ -61288,8 +61277,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListFeedback. All fields are optional; multiple fields
-   * set at the same time are combined via logical AND.
+   * Filter conditions for ListFeedback. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationFeedbackFilter}
@@ -61785,8 +61773,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListFeedback. All fields are optional; multiple fields
-     * set at the same time are combined via logical AND.
+     * Filter conditions for ListFeedback. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationFeedbackFilter}
@@ -70009,8 +69996,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Threshold set evaluated by a release gate. Nested in a dedicated message so
-   * presence can be detected at the message level (proto3 scalars carry no presence).
+   * Threshold set evaluated by a release gate. Nested in a dedicated message so presence can be detected at the message level (proto3 scalars carry no presence).
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateThresholds}
@@ -70337,8 +70323,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Threshold set evaluated by a release gate. Nested in a dedicated message so
-     * presence can be detected at the message level (proto3 scalars carry no presence).
+     * Threshold set evaluated by a release gate. Nested in a dedicated message so presence can be detected at the message level (proto3 scalars carry no presence).
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateThresholds}
@@ -70875,8 +70860,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Safety section of a release gate: a separate adversarial experiment scored
-   * with safety evaluators.
+   * Safety section of a release gate: a separate adversarial experiment scored with safety evaluators.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateSafetyConfig}
@@ -71322,8 +71306,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Safety section of a release gate: a separate adversarial experiment scored
-     * with safety evaluators.
+     * Safety section of a release gate: a separate adversarial experiment scored with safety evaluators.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateSafetyConfig}
@@ -72424,8 +72407,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * A release gate: a named set of thresholds over evaluator scores, regression
-   * deltas and telemetry that decides whether a candidate configuration ships.
+   * A release gate: a named set of thresholds over evaluator scores, regression deltas and telemetry that decides whether a candidate configuration ships.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGate}
@@ -73654,8 +73636,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * A release gate: a named set of thresholds over evaluator scores, regression
-     * deltas and telemetry that decides whether a candidate configuration ships.
+     * A release gate: a named set of thresholds over evaluator scores, regression deltas and telemetry that decides whether a candidate configuration ships.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGate}
@@ -83901,8 +83882,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListReleaseGates. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListReleaseGates. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateFilter}
@@ -84218,8 +84198,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListReleaseGates. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListReleaseGates. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateFilter}
@@ -92621,8 +92600,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListReleaseGateRuns. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListReleaseGateRuns. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateRunFilter}
@@ -92915,8 +92893,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListReleaseGateRuns. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListReleaseGateRuns. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReleaseGateRunFilter}
@@ -97087,8 +97064,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * A scorecard: a named weighted multi-criteria roll-up definition applied to
-   * experiments for release reporting.
+   * A scorecard: a named weighted multi-criteria roll-up definition applied to experiments for release reporting.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationScorecard}
@@ -97883,8 +97859,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * A scorecard: a named weighted multi-criteria roll-up definition applied to
-     * experiments for release reporting.
+     * A scorecard: a named weighted multi-criteria roll-up definition applied to experiments for release reporting.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationScorecard}
@@ -101819,8 +101794,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListScorecards. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListScorecards. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationScorecardFilter}
@@ -102076,8 +102050,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListScorecards. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListScorecards. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationScorecardFilter}
@@ -132246,8 +132219,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListSchedules. All fields are optional; multiple fields
-   * set at the same time are combined via logical AND.
+   * Filter conditions for ListSchedules. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationScheduleFilter}
@@ -132567,8 +132539,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListSchedules. All fields are optional; multiple fields
-     * set at the same time are combined via logical AND.
+     * Filter conditions for ListSchedules. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationScheduleFilter}
@@ -138404,8 +138375,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * An immutable persisted report artifact (release summaries, gate sign-offs,
-   * exported evaluation snapshots).
+   * An immutable persisted report artifact (release summaries, gate sign-offs, exported evaluation snapshots).
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReport}
@@ -139320,8 +139290,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * An immutable persisted report artifact (release summaries, gate sign-offs,
-     * exported evaluation snapshots).
+     * An immutable persisted report artifact (release summaries, gate sign-offs, exported evaluation snapshots).
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReport}
@@ -143359,8 +143328,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListReports. All fields are optional; multiple fields
-   * set at the same time are combined via logical AND.
+   * Filter conditions for ListReports. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationReportFilter}
@@ -143674,8 +143642,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListReports. All fields are optional; multiple fields
-     * set at the same time are combined via logical AND.
+     * Filter conditions for ListReports. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationReportFilter}
@@ -148435,13 +148402,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * RAGFlow variant override for an A/B experiment running on a RAG-classifier
-   * project (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;). Where an IntentAgent variant
-   * overrides the LLM via &lt;code&gt;ccai_service_names&lt;/code&gt;, a RAG variant overrides
-   * the project's chat-assistant LLM CcaiService and the retrieval parameters used
-   * when answering the assigned sessions. Override-or-inherit semantics apply per
-   * field: an empty / zero value means "inherit the project's base
-   * IntentRagflowClassifier config for this field".
+   * RAGFlow variant override for an A/B experiment running on a RAG-classifier project (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;). Where an IntentAgent variant overrides the LLM via &lt;code&gt;ccai_service_names&lt;/code&gt;, a RAG variant overrides the project's chat-assistant LLM CcaiService and the retrieval parameters used when answering the assigned sessions. Override-or-inherit semantics apply per field: an empty / zero value means "inherit the project's base IntentRagflowClassifier config for this field".
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.RagVariantConfig}
@@ -148854,13 +148815,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * RAGFlow variant override for an A/B experiment running on a RAG-classifier
-     * project (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;). Where an IntentAgent variant
-     * overrides the LLM via &lt;code&gt;ccai_service_names&lt;/code&gt;, a RAG variant overrides
-     * the project's chat-assistant LLM CcaiService and the retrieval parameters used
-     * when answering the assigned sessions. Override-or-inherit semantics apply per
-     * field: an empty / zero value means "inherit the project's base
-     * IntentRagflowClassifier config for this field".
+     * RAGFlow variant override for an A/B experiment running on a RAG-classifier project (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;). Where an IntentAgent variant overrides the LLM via &lt;code&gt;ccai_service_names&lt;/code&gt;, a RAG variant overrides the project's chat-assistant LLM CcaiService and the retrieval parameters used when answering the assigned sessions. Override-or-inherit semantics apply per field: an empty / zero value means "inherit the project's base IntentRagflowClassifier config for this field".
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.RagVariantConfig}
@@ -149695,19 +149650,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * One routing variant of an A/B experiment. The variant overrides the model used
-   * for the sessions assigned to it. A variant is one of two shapes depending on
-   * the project's classifier:
-   * &lt;ul&gt;
-   * &lt;li&gt;&lt;b&gt;IntentAgent projects&lt;/b&gt; — the variant overrides the LLM connection
-   * via &lt;code&gt;ccai_service_names&lt;/code&gt; (+ optional &lt;code&gt;model_name&lt;/code&gt; /
-   * &lt;code&gt;prompt_version&lt;/code&gt;).&lt;/li&gt;
-   * &lt;li&gt;&lt;b&gt;RAG projects&lt;/b&gt; (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;) — the variant
-   * overrides the chat-assistant LLM CcaiService and retrieval parameters via
-   * &lt;code&gt;rag_variant_config&lt;/code&gt;.&lt;/li&gt;
-   * &lt;/ul&gt;
-   * The two override shapes are mutually exclusive per variant; the server applies
-   * whichever matches the project's classifier type.
+   * One routing variant of an A/B experiment. The variant overrides the model used for the sessions assigned to it. A variant is one of two shapes depending on the project's classifier: &lt;ul&gt; &lt;li&gt;&lt;b&gt;IntentAgent projects&lt;/b&gt; — the variant overrides the LLM connection via &lt;code&gt;ccai_service_names&lt;/code&gt; (+ optional &lt;code&gt;model_name&lt;/code&gt; / &lt;code&gt;prompt_version&lt;/code&gt;).&lt;/li&gt; &lt;li&gt;&lt;b&gt;RAG projects&lt;/b&gt; (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;) — the variant overrides the chat-assistant LLM CcaiService and retrieval parameters via &lt;code&gt;rag_variant_config&lt;/code&gt;.&lt;/li&gt; &lt;/ul&gt; The two override shapes are mutually exclusive per variant; the server applies whichever matches the project's classifier type.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAbVariant}
@@ -150398,19 +150341,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * One routing variant of an A/B experiment. The variant overrides the model used
-     * for the sessions assigned to it. A variant is one of two shapes depending on
-     * the project's classifier:
-     * &lt;ul&gt;
-     * &lt;li&gt;&lt;b&gt;IntentAgent projects&lt;/b&gt; — the variant overrides the LLM connection
-     * via &lt;code&gt;ccai_service_names&lt;/code&gt; (+ optional &lt;code&gt;model_name&lt;/code&gt; /
-     * &lt;code&gt;prompt_version&lt;/code&gt;).&lt;/li&gt;
-     * &lt;li&gt;&lt;b&gt;RAG projects&lt;/b&gt; (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;) — the variant
-     * overrides the chat-assistant LLM CcaiService and retrieval parameters via
-     * &lt;code&gt;rag_variant_config&lt;/code&gt;.&lt;/li&gt;
-     * &lt;/ul&gt;
-     * The two override shapes are mutually exclusive per variant; the server applies
-     * whichever matches the project's classifier type.
+     * One routing variant of an A/B experiment. The variant overrides the model used for the sessions assigned to it. A variant is one of two shapes depending on the project's classifier: &lt;ul&gt; &lt;li&gt;&lt;b&gt;IntentAgent projects&lt;/b&gt; — the variant overrides the LLM connection via &lt;code&gt;ccai_service_names&lt;/code&gt; (+ optional &lt;code&gt;model_name&lt;/code&gt; / &lt;code&gt;prompt_version&lt;/code&gt;).&lt;/li&gt; &lt;li&gt;&lt;b&gt;RAG projects&lt;/b&gt; (&lt;code&gt;IntentRagflowClassifier&lt;/code&gt;) — the variant overrides the chat-assistant LLM CcaiService and retrieval parameters via &lt;code&gt;rag_variant_config&lt;/code&gt;.&lt;/li&gt; &lt;/ul&gt; The two override shapes are mutually exclusive per variant; the server applies whichever matches the project's classifier type.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAbVariant}
@@ -152106,8 +152037,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * An A/B experiment: a set of routing variants split over live DetectIntent
-   * traffic for a (project, language_code) scope.
+   * An A/B experiment: a set of routing variants split over live DetectIntent traffic for a (project, language_code) scope.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAbExperiment}
@@ -153167,8 +153097,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * An A/B experiment: a set of routing variants split over live DetectIntent
-     * traffic for a (project, language_code) scope.
+     * An A/B experiment: a set of routing variants split over live DetectIntent traffic for a (project, language_code) scope.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAbExperiment}
@@ -159173,8 +159102,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListAbExperiments. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListAbExperiments. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAbExperimentFilter}
@@ -159467,8 +159395,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListAbExperiments. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListAbExperiments. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAbExperimentFilter}
@@ -169073,12 +169000,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * A computed, read-only rollout recommendation for an A/B experiment: which
-   * variant currently wins against the control on the chosen optimize metric,
-   * under the requested statistical guard-rails. Stateless — recomputed on demand
-   * by &lt;code&gt;LlmEvaluationGetAbRolloutRecommendation&lt;/code&gt; from the per-variant
-   * results rollup; nothing is persisted and no traffic / config changes. The
-   * operator decides whether to apply it via &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;.
+   * A computed, read-only rollout recommendation for an A/B experiment: which variant currently wins against the control on the chosen optimize metric, under the requested statistical guard-rails. Stateless — recomputed on demand by &lt;code&gt;LlmEvaluationGetAbRolloutRecommendation&lt;/code&gt; from the per-variant results rollup; nothing is persisted and no traffic / config changes. The operator decides whether to apply it via &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAbRolloutRecommendation}
@@ -169739,12 +169661,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * A computed, read-only rollout recommendation for an A/B experiment: which
-     * variant currently wins against the control on the chosen optimize metric,
-     * under the requested statistical guard-rails. Stateless — recomputed on demand
-     * by &lt;code&gt;LlmEvaluationGetAbRolloutRecommendation&lt;/code&gt; from the per-variant
-     * results rollup; nothing is persisted and no traffic / config changes. The
-     * operator decides whether to apply it via &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;.
+     * A computed, read-only rollout recommendation for an A/B experiment: which variant currently wins against the control on the chosen optimize metric, under the requested statistical guard-rails. Stateless — recomputed on demand by &lt;code&gt;LlmEvaluationGetAbRolloutRecommendation&lt;/code&gt; from the per-variant results rollup; nothing is persisted and no traffic / config changes. The operator decides whether to apply it via &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAbRolloutRecommendation}
@@ -171072,13 +170989,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * The persisted audit record of an A/B rollout that an operator explicitly
-   * applied: it captures which variant's config was promoted to the project's
-   * classifier default, on which metric, and the statistics at the moment of
-   * application. Written + returned by &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;;
-   * read back via &lt;code&gt;LlmEvaluationGetAbRolloutDecision&lt;/code&gt; /
-   * &lt;code&gt;LlmEvaluationListAbRolloutDecisions&lt;/code&gt;. There is no auto-rollout —
-   * every decision row corresponds to an explicit operator action.
+   * The persisted audit record of an A/B rollout that an operator explicitly applied: it captures which variant's config was promoted to the project's classifier default, on which metric, and the statistics at the moment of application. Written + returned by &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;; read back via &lt;code&gt;LlmEvaluationGetAbRolloutDecision&lt;/code&gt; / &lt;code&gt;LlmEvaluationListAbRolloutDecisions&lt;/code&gt;. There is no auto-rollout — every decision row corresponds to an explicit operator action.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAbRolloutDecision}
@@ -172000,13 +171911,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * The persisted audit record of an A/B rollout that an operator explicitly
-     * applied: it captures which variant's config was promoted to the project's
-     * classifier default, on which metric, and the statistics at the moment of
-     * application. Written + returned by &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;;
-     * read back via &lt;code&gt;LlmEvaluationGetAbRolloutDecision&lt;/code&gt; /
-     * &lt;code&gt;LlmEvaluationListAbRolloutDecisions&lt;/code&gt;. There is no auto-rollout —
-     * every decision row corresponds to an explicit operator action.
+     * The persisted audit record of an A/B rollout that an operator explicitly applied: it captures which variant's config was promoted to the project's classifier default, on which metric, and the statistics at the moment of application. Written + returned by &lt;code&gt;LlmEvaluationApplyAbRollout&lt;/code&gt;; read back via &lt;code&gt;LlmEvaluationGetAbRolloutDecision&lt;/code&gt; / &lt;code&gt;LlmEvaluationListAbRolloutDecisions&lt;/code&gt;. There is no auto-rollout — every decision row corresponds to an explicit operator action.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAbRolloutDecision}
@@ -173910,10 +173815,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request to compute a rollout recommendation for an A/B experiment. Read-only /
-   * stateless — computes the winner-vs-control statistics on demand under the
-   * supplied guard-rails and returns a LlmEvaluationAbRolloutRecommendation
-   * without mutating anything.
+   * Request to compute a rollout recommendation for an A/B experiment. Read-only / stateless — computes the winner-vs-control statistics on demand under the supplied guard-rails and returns a LlmEvaluationAbRolloutRecommendation without mutating anything.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.GetLlmEvaluationAbRolloutRecommendationRequest}
@@ -174411,10 +174313,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request to compute a rollout recommendation for an A/B experiment. Read-only /
-     * stateless — computes the winner-vs-control statistics on demand under the
-     * supplied guard-rails and returns a LlmEvaluationAbRolloutRecommendation
-     * without mutating anything.
+     * Request to compute a rollout recommendation for an A/B experiment. Read-only / stateless — computes the winner-vs-control statistics on demand under the supplied guard-rails and returns a LlmEvaluationAbRolloutRecommendation without mutating anything.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.GetLlmEvaluationAbRolloutRecommendationRequest}
@@ -175299,10 +175198,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request to apply an A/B rollout: promotes the chosen variant's config to the
-   * project's classifier default, stops the experiment and writes the audit
-   * decision. Idempotent — re-applying the same already-applied experiment returns
-   * the existing decision rather than promoting twice.
+   * Request to apply an A/B rollout: promotes the chosen variant's config to the project's classifier default, stops the experiment and writes the audit decision. Idempotent — re-applying the same already-applied experiment returns the existing decision rather than promoting twice.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.ApplyLlmEvaluationAbRolloutRequest}
@@ -175775,10 +175671,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request to apply an A/B rollout: promotes the chosen variant's config to the
-     * project's classifier default, stops the experiment and writes the audit
-     * decision. Idempotent — re-applying the same already-applied experiment returns
-     * the existing decision rather than promoting twice.
+     * Request to apply an A/B rollout: promotes the chosen variant's config to the project's classifier default, stops the experiment and writes the audit decision. Idempotent — re-applying the same already-applied experiment returns the existing decision rather than promoting twice.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.ApplyLlmEvaluationAbRolloutRequest}
@@ -176580,8 +176473,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request to get a single A/B rollout decision (the applied audit record) for an
-   * experiment.
+   * Request to get a single A/B rollout decision (the applied audit record) for an experiment.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.GetLlmEvaluationAbRolloutDecisionRequest}
@@ -177010,8 +176902,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request to get a single A/B rollout decision (the applied audit record) for an
-     * experiment.
+     * Request to get a single A/B rollout decision (the applied audit record) for an experiment.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.GetLlmEvaluationAbRolloutDecisionRequest}
@@ -177750,8 +177641,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListAbRolloutDecisions. All fields are optional;
-   * multiple fields set at the same time are combined via logical AND.
+   * Filter conditions for ListAbRolloutDecisions. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAbRolloutDecisionFilter}
@@ -178065,8 +177955,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListAbRolloutDecisions. All fields are optional;
-     * multiple fields set at the same time are combined via logical AND.
+     * Filter conditions for ListAbRolloutDecisions. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAbRolloutDecisionFilter}
@@ -178602,8 +178491,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request to list A/B rollout decisions within a project, optionally narrowed by
-   * filter (typically by experiment).
+   * Request to list A/B rollout decisions within a project, optionally narrowed by filter (typically by experiment).
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.ListLlmEvaluationAbRolloutDecisionsRequest}
@@ -179104,8 +178992,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request to list A/B rollout decisions within a project, optionally narrowed by
-     * filter (typically by experiment).
+     * Request to list A/B rollout decisions within a project, optionally narrowed by filter (typically by experiment).
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.ListLlmEvaluationAbRolloutDecisionsRequest}
@@ -181227,9 +181114,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Optional filter narrowing which already-persisted live session steps an
-   * online-evaluation config samples. All fields are optional; multiple fields set
-   * at the same time are combined via logical AND.
+   * Optional filter narrowing which already-persisted live session steps an online-evaluation config samples. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineSessionFilter}
@@ -181678,9 +181563,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Optional filter narrowing which already-persisted live session steps an
-     * online-evaluation config samples. All fields are optional; multiple fields set
-     * at the same time are combined via logical AND.
+     * Optional filter narrowing which already-persisted live session steps an online-evaluation config samples. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineSessionFilter}
@@ -182847,11 +182730,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * An online-evaluation config: a per-(project, language_code) definition that a
-   * swarm-safe background worker uses to sample already-persisted live session
-   * steps, score the recorded answer with a reference-free evaluator set, and
-   * enqueue failing steps into the annotation queue. Mirrors the LlmEvaluationSchedule
-   * scoping / audit / enabled-flag shape.
+   * An online-evaluation config: a per-(project, language_code) definition that a swarm-safe background worker uses to sample already-persisted live session steps, score the recorded answer with a reference-free evaluator set, and enqueue failing steps into the annotation queue. Mirrors the LlmEvaluationSchedule scoping / audit / enabled-flag shape.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineConfig}
@@ -184002,11 +183881,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * An online-evaluation config: a per-(project, language_code) definition that a
-     * swarm-safe background worker uses to sample already-persisted live session
-     * steps, score the recorded answer with a reference-free evaluator set, and
-     * enqueue failing steps into the annotation queue. Mirrors the LlmEvaluationSchedule
-     * scoping / audit / enabled-flag shape.
+     * An online-evaluation config: a per-(project, language_code) definition that a swarm-safe background worker uses to sample already-persisted live session steps, score the recorded answer with a reference-free evaluator set, and enqueue failing steps into the annotation queue. Mirrors the LlmEvaluationSchedule scoping / audit / enabled-flag shape.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineConfig}
@@ -188605,8 +188480,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListOnlineConfigs. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListOnlineConfigs. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineConfigFilter}
@@ -188889,8 +188763,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListOnlineConfigs. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListOnlineConfigs. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineConfigFilter}
@@ -194643,11 +194516,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * A self-contained online-evaluation result: one row per scored session step.
-   * Per-criterion feedbacks are stored as an embedded repeated LlmEvaluationFeedback
-   * list (exactly like LlmEvaluationTurnResult.feedbacks — NOT persisted into the
-   * experiment-scoped llm_feedback table). Produced by the online-evaluation worker;
-   * read-only over the API.
+   * A self-contained online-evaluation result: one row per scored session step. Per-criterion feedbacks are stored as an embedded repeated LlmEvaluationFeedback list (exactly like LlmEvaluationTurnResult.feedbacks — NOT persisted into the experiment-scoped llm_feedback table). Produced by the online-evaluation worker; read-only over the API.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineResult}
@@ -195514,11 +195383,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * A self-contained online-evaluation result: one row per scored session step.
-     * Per-criterion feedbacks are stored as an embedded repeated LlmEvaluationFeedback
-     * list (exactly like LlmEvaluationTurnResult.feedbacks — NOT persisted into the
-     * experiment-scoped llm_feedback table). Produced by the online-evaluation worker;
-     * read-only over the API.
+     * A self-contained online-evaluation result: one row per scored session step. Per-criterion feedbacks are stored as an embedded repeated LlmEvaluationFeedback list (exactly like LlmEvaluationTurnResult.feedbacks — NOT persisted into the experiment-scoped llm_feedback table). Produced by the online-evaluation worker; read-only over the API.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineResult}
@@ -198616,8 +198481,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListOnlineResults. All fields are optional; multiple
-   * fields set at the same time are combined via logical AND.
+   * Filter conditions for ListOnlineResults. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineResultFilter}
@@ -198928,8 +198792,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListOnlineResults. All fields are optional; multiple
-     * fields set at the same time are combined via logical AND.
+     * Filter conditions for ListOnlineResults. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationOnlineResultFilter}
@@ -202261,9 +202124,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * A human-review annotation-queue item: one per failing session step enqueued by
-   * the online-evaluation worker. The reviewer annotates (status / reason) and may
-   * promote the offending session into a regression dataset.
+   * A human-review annotation-queue item: one per failing session step enqueued by the online-evaluation worker. The reviewer annotates (status / reason) and may promote the offending session into a regression dataset.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAnnotationQueueItem}
@@ -203257,9 +203118,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * A human-review annotation-queue item: one per failing session step enqueued by
-     * the online-evaluation worker. The reviewer annotates (status / reason) and may
-     * promote the offending session into a regression dataset.
+     * A human-review annotation-queue item: one per failing session step enqueued by the online-evaluation worker. The reviewer annotates (status / reason) and may promote the offending session into a regression dataset.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAnnotationQueueItem}
@@ -206348,8 +206207,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Filter conditions for ListAnnotationQueueItems. All fields are optional;
-   * multiple fields set at the same time are combined via logical AND.
+   * Filter conditions for ListAnnotationQueueItems. All fields are optional; multiple fields set at the same time are combined via logical AND.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmEvaluationAnnotationQueueItemFilter}
@@ -206640,8 +206498,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Filter conditions for ListAnnotationQueueItems. All fields are optional;
-     * multiple fields set at the same time are combined via logical AND.
+     * Filter conditions for ListAnnotationQueueItems. All fields are optional; multiple fields set at the same time are combined via logical AND.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.LlmEvaluationAnnotationQueueItemFilter}
@@ -211316,9 +211173,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Request to promote an annotation-queue item into a regression dataset. Thin
-   * server-side composition over LlmEvaluationCreateExamplesFromSession; the item
-   * status is flipped to PROMOTED and the dataset name stamped on success.
+   * Request to promote an annotation-queue item into a regression dataset. Thin server-side composition over LlmEvaluationCreateExamplesFromSession; the item status is flipped to PROMOTED and the dataset name stamped on success.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.PromoteLlmEvaluationAnnotationQueueItemRequest}
@@ -211845,9 +211700,7 @@ public final class LlmEvaluation extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Request to promote an annotation-queue item into a regression dataset. Thin
-     * server-side composition over LlmEvaluationCreateExamplesFromSession; the item
-     * status is flipped to PROMOTED and the dataset name stamped on success.
+     * Request to promote an annotation-queue item into a regression dataset. Thin server-side composition over LlmEvaluationCreateExamplesFromSession; the item status is flipped to PROMOTED and the dataset name stamped on success.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.PromoteLlmEvaluationAnnotationQueueItemRequest}

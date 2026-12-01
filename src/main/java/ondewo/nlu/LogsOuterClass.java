@@ -359,8 +359,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * The state of CAI&amp;apos;s capture of one log stream. This describes the CAPTURE, not the process or the
-   * container.
+   * The state of CAI&amp;apos;s capture of one log stream. This describes the CAPTURE, not the process or the container.
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.CaiLogCaptureState}
@@ -552,9 +551,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * Identifies a field of &lt;a href="index.html#ondewo.nlu.CaiLogFilter"&gt;CaiLogFilter&lt;/a&gt;. Used by
-   * &lt;a href="index.html#ondewo.nlu.ListLogsResponse"&gt;ListLogsResponse.scope_limited_filters&lt;/a&gt; to declare which
-   * filters could only be applied inside the returned window.
+   * Identifies a field of &lt;a href="index.html#ondewo.nlu.CaiLogFilter"&gt;CaiLogFilter&lt;/a&gt;. Used by &lt;a href="index.html#ondewo.nlu.ListLogsResponse"&gt;ListLogsResponse.scope_limited_filters&lt;/a&gt; to declare which filters could only be applied inside the returned window.
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.CaiLogFilterField}
@@ -776,9 +773,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * Why the SERVER ended a &lt;code&gt;StreamLogs&lt;/code&gt; stream. Carried by the final
-   * &lt;a href="index.html#ondewo.nlu.StreamLogsResponse"&gt;StreamLogsResponse&lt;/a&gt; beside the human-readable
-   * &lt;code&gt;end_reason&lt;/code&gt;. A stream ended by the client has no final message.
+   * Why the SERVER ended a &lt;code&gt;StreamLogs&lt;/code&gt; stream. Carried by the final &lt;a href="index.html#ondewo.nlu.StreamLogsResponse"&gt;StreamLogsResponse&lt;/a&gt; beside the human-readable &lt;code&gt;end_reason&lt;/code&gt;. A stream ended by the client has no final message.
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.CaiLogStreamEndReason}
@@ -991,8 +986,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * File format of an &lt;a href="index.html#ondewo.nlu.Logs.ExportLogs"&gt;ExportLogs&lt;/a&gt; export. Every format is UTF-8
-   * with &lt;code&gt;&#92;n&lt;/code&gt; line endings and one entry per record; a multi-line entry stays one record.
+   * File format of an &lt;a href="index.html#ondewo.nlu.Logs.ExportLogs"&gt;ExportLogs&lt;/a&gt; export. Every format is UTF-8 with &lt;code&gt;&#92;n&lt;/code&gt; line endings and one entry per record; a multi-line entry stays one record.
    * </pre>
    *
    * Protobuf enum {@code ondewo.nlu.CaiLogExportFormat}
@@ -1597,8 +1591,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * A single captured log record. One record may span several physical lines: a Python traceback, a protobuf
-   * &lt;code&gt;str()&lt;/code&gt; dump and a multi-line banner are all one record and are stored and returned as one entry.
+   * A single captured log record. One record may span several physical lines: a Python traceback, a protobuf &lt;code&gt;str()&lt;/code&gt; dump and a multi-line banner are all one record and are stored and returned as one entry.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.CaiLogEntry}
@@ -2810,8 +2803,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * A single captured log record. One record may span several physical lines: a Python traceback, a protobuf
-     * &lt;code&gt;str()&lt;/code&gt; dump and a multi-line banner are all one record and are stored and returned as one entry.
+     * A single captured log record. One record may span several physical lines: a Python traceback, a protobuf &lt;code&gt;str()&lt;/code&gt; dump and a multi-line banner are all one record and are stored and returned as one entry.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.CaiLogEntry}
@@ -5895,12 +5887,9 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * Narrows a log query. Every field is optional; an empty repeated field means &amp;quot;do not filter on
-   * this&amp;quot;. Fields are combined with AND; the values within one repeated field are combined with OR.
+   * Narrows a log query. Every field is optional; an empty repeated field means &amp;quot;do not filter on this&amp;quot;. Fields are combined with AND; the values within one repeated field are combined with OR.
    *
-   * &lt;p&gt;Filters fall into two groups. IDENTITY filters (fields 1 to 19) select which log streams, operations and
-   * projects are of interest. CONTENT filters (fields 20 to 30) select which entries of those to return. The time
-   * window (fields 31, 32) is neither.&lt;/p&gt;
+   * Filters fall into two groups. IDENTITY filters (fields 1 to 19) select which log streams, operations and projects are of interest. CONTENT filters (fields 20 to 30) select which entries of those to return. The time window (fields 31, 32) is neither.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.CaiLogFilter}
@@ -7707,12 +7696,9 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Narrows a log query. Every field is optional; an empty repeated field means &amp;quot;do not filter on
-     * this&amp;quot;. Fields are combined with AND; the values within one repeated field are combined with OR.
+     * Narrows a log query. Every field is optional; an empty repeated field means &amp;quot;do not filter on this&amp;quot;. Fields are combined with AND; the values within one repeated field are combined with OR.
      *
-     * &lt;p&gt;Filters fall into two groups. IDENTITY filters (fields 1 to 19) select which log streams, operations and
-     * projects are of interest. CONTENT filters (fields 20 to 30) select which entries of those to return. The time
-     * window (fields 31, 32) is neither.&lt;/p&gt;
+     * Filters fall into two groups. IDENTITY filters (fields 1 to 19) select which log streams, operations and projects are of interest. CONTENT filters (fields 20 to 30) select which entries of those to return. The time window (fields 31, 32) is neither.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.CaiLogFilter}
@@ -11891,8 +11877,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * One capture of one server process or of one container. A server process that restarts, and a container
-   * recreated under a new id, yield a NEW log stream.
+   * One capture of one server process or of one container. A server process that restarts, and a container recreated under a new id, yield a NEW log stream.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.CaiLogStream}
@@ -13068,8 +13053,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * One capture of one server process or of one container. A server process that restarts, and a container
-     * recreated under a new id, yield a NEW log stream.
+     * One capture of one server process or of one container. A server process that restarts, and a container recreated under a new id, yield a NEW log stream.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.CaiLogStream}
@@ -17003,9 +16987,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * The response message for &lt;a href="index.html#ondewo.nlu.Logs.StreamLogs"&gt;Logs.StreamLogs&lt;/a&gt;. The stream
-   * carries an envelope rather than a bare entry so that a viewer can tell a healthy quiet source from a capture
-   * that has died.
+   * The response message for &lt;a href="index.html#ondewo.nlu.Logs.StreamLogs"&gt;Logs.StreamLogs&lt;/a&gt;. The stream carries an envelope rather than a bare entry so that a viewer can tell a healthy quiet source from a capture that has died.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.StreamLogsResponse}
@@ -17565,9 +17547,7 @@ public final class LogsOuterClass extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * The response message for &lt;a href="index.html#ondewo.nlu.Logs.StreamLogs"&gt;Logs.StreamLogs&lt;/a&gt;. The stream
-     * carries an envelope rather than a bare entry so that a viewer can tell a healthy quiet source from a capture
-     * that has died.
+     * The response message for &lt;a href="index.html#ondewo.nlu.Logs.StreamLogs"&gt;Logs.StreamLogs&lt;/a&gt;. The stream carries an envelope rather than a bare entry so that a viewer can tell a healthy quiet source from a capture that has died.
      * </pre>
      *
      * Protobuf type {@code ondewo.nlu.StreamLogsResponse}

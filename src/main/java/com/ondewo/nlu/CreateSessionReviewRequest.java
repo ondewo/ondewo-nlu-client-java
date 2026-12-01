@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Request to persist a session review for a given session.
- * As a side effect, training data in ondewo-cai may also be updated.
+ * Request to persist a session review for a given session. As a side effect, training data in ondewo-cai may also be updated.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.CreateSessionReviewRequest}
@@ -419,8 +418,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Request to persist a session review for a given session.
-   * As a side effect, training data in ondewo-cai may also be updated.
+   * Request to persist a session review for a given session. As a side effect, training data in ondewo-cai may also be updated.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.CreateSessionReviewRequest}

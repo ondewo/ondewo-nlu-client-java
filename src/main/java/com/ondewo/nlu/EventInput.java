@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Events allow for matching intents by event name instead of the natural language input.
- * For instance, input &lt;code&gt;&amp;lt;event: { name: &amp;quot;welcome_event&amp;quot;, parameters: { name: &amp;quot;Sam&amp;quot; } }&amp;gt;&lt;/code&gt; can trigger a personalized welcome response.
- * The parameter &lt;code&gt;name&lt;/code&gt; may be used by the agent in the response: &lt;code&gt;&amp;quot;Hello #welcome_event.name! What can I do for you today?&amp;quot;&lt;/code&gt;.
+ * Events allow for matching intents by event name instead of the natural language input. For instance, input &lt;code&gt;&amp;lt;event: { name: &amp;quot;welcome_event&amp;quot;, parameters: { name: &amp;quot;Sam&amp;quot; } }&amp;gt;&lt;/code&gt; can trigger a personalized welcome response. The parameter &lt;code&gt;name&lt;/code&gt; may be used by the agent in the response: &lt;code&gt;&amp;quot;Hello #welcome_event.name! What can I do for you today?&amp;quot;&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.EventInput}
@@ -383,9 +381,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Events allow for matching intents by event name instead of the natural language input.
-   * For instance, input &lt;code&gt;&amp;lt;event: { name: &amp;quot;welcome_event&amp;quot;, parameters: { name: &amp;quot;Sam&amp;quot; } }&amp;gt;&lt;/code&gt; can trigger a personalized welcome response.
-   * The parameter &lt;code&gt;name&lt;/code&gt; may be used by the agent in the response: &lt;code&gt;&amp;quot;Hello #welcome_event.name! What can I do for you today?&amp;quot;&lt;/code&gt;.
+   * Events allow for matching intents by event name instead of the natural language input. For instance, input &lt;code&gt;&amp;lt;event: { name: &amp;quot;welcome_event&amp;quot;, parameters: { name: &amp;quot;Sam&amp;quot; } }&amp;gt;&lt;/code&gt; can trigger a personalized welcome response. The parameter &lt;code&gt;name&lt;/code&gt; may be used by the agent in the response: &lt;code&gt;&amp;quot;Hello #welcome_event.name! What can I do for you today?&amp;quot;&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.EventInput}

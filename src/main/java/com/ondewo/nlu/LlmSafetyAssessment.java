@@ -7,11 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Native safety assessment for one LLM call, computed at telemetry build time by
- * a dependency-free (regex / substring) assessor over the call's input / output
- * text. Additive, optional: absent when safety scoring is disabled. This is the
- * live MONITORING signal; the offline LLM-judge safety evaluators live in
- * &lt;code&gt;llm_evaluation.proto&lt;/code&gt;.
+ * Native safety assessment for one LLM call, computed at telemetry build time by a dependency-free (regex / substring) assessor over the call's input / output text. Additive, optional: absent when safety scoring is disabled. This is the live MONITORING signal; the offline LLM-judge safety evaluators live in &lt;code&gt;llm_evaluation.proto&lt;/code&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.LlmSafetyAssessment}
@@ -479,11 +475,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Native safety assessment for one LLM call, computed at telemetry build time by
-   * a dependency-free (regex / substring) assessor over the call's input / output
-   * text. Additive, optional: absent when safety scoring is disabled. This is the
-   * live MONITORING signal; the offline LLM-judge safety evaluators live in
-   * &lt;code&gt;llm_evaluation.proto&lt;/code&gt;.
+   * Native safety assessment for one LLM call, computed at telemetry build time by a dependency-free (regex / substring) assessor over the call's input / output text. Additive, optional: absent when safety scoring is disabled. This is the live MONITORING signal; the offline LLM-judge safety evaluators live in &lt;code&gt;llm_evaluation.proto&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.LlmSafetyAssessment}

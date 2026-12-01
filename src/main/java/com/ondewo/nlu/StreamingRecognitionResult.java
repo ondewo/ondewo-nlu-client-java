@@ -17,8 +17,7 @@ package com.ondewo.nlu;
  *
  * 3.  transcript: &amp;quot;to be&amp;quot;
  *
- * 4.  transcript: &amp;quot;to be or not to be&amp;quot;
- * is_final: true
+ * 4.  transcript: &amp;quot;to be or not to be&amp;quot; is_final: true
  *
  * 5.  transcript: &amp;quot; that&amp;apos;s&amp;quot;
  *
@@ -26,17 +25,13 @@ package com.ondewo.nlu;
  *
  * 7.  recognition_event_type: &lt;code&gt;RECOGNITION_EVENT_END_OF_SINGLE_UTTERANCE&lt;/code&gt;
  *
- * 8.  transcript: &amp;quot; that is the question&amp;quot;
- * is_final: true
+ * 8.  transcript: &amp;quot; that is the question&amp;quot; is_final: true
  *
  * Only two of the responses contain final results (#4 and #8 indicated by &lt;code&gt;is_final: true&lt;/code&gt;). Concatenating these generates the full transcript: &lt;code&gt;"to be or not to be that is the question"&lt;/code&gt;.
  *
  * In each response we populate:
  *
- * &lt;ul&gt;
- * &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_TRANSCRIPT&lt;/code&gt;: &lt;code&gt;transcript&lt;/code&gt; and possibly &lt;code&gt;is_final&lt;/code&gt;.&lt;/li&gt;
- * &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_END_OF_SINGLE_UTTERANCE&lt;/code&gt;: only &lt;code&gt;event_type&lt;/code&gt;.&lt;/li&gt;
- * &lt;/ul&gt;
+ * &lt;ul&gt; &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_TRANSCRIPT&lt;/code&gt;: &lt;code&gt;transcript&lt;/code&gt; and possibly &lt;code&gt;is_final&lt;/code&gt;.&lt;/li&gt; &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_END_OF_SINGLE_UTTERANCE&lt;/code&gt;: only &lt;code&gt;event_type&lt;/code&gt;.&lt;/li&gt; &lt;/ul&gt;
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.StreamingRecognitionResult}
@@ -571,8 +566,7 @@ private static final long serialVersionUID = 0L;
    *
    * 3.  transcript: &amp;quot;to be&amp;quot;
    *
-   * 4.  transcript: &amp;quot;to be or not to be&amp;quot;
-   * is_final: true
+   * 4.  transcript: &amp;quot;to be or not to be&amp;quot; is_final: true
    *
    * 5.  transcript: &amp;quot; that&amp;apos;s&amp;quot;
    *
@@ -580,17 +574,13 @@ private static final long serialVersionUID = 0L;
    *
    * 7.  recognition_event_type: &lt;code&gt;RECOGNITION_EVENT_END_OF_SINGLE_UTTERANCE&lt;/code&gt;
    *
-   * 8.  transcript: &amp;quot; that is the question&amp;quot;
-   * is_final: true
+   * 8.  transcript: &amp;quot; that is the question&amp;quot; is_final: true
    *
    * Only two of the responses contain final results (#4 and #8 indicated by &lt;code&gt;is_final: true&lt;/code&gt;). Concatenating these generates the full transcript: &lt;code&gt;"to be or not to be that is the question"&lt;/code&gt;.
    *
    * In each response we populate:
    *
-   * &lt;ul&gt;
-   * &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_TRANSCRIPT&lt;/code&gt;: &lt;code&gt;transcript&lt;/code&gt; and possibly &lt;code&gt;is_final&lt;/code&gt;.&lt;/li&gt;
-   * &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_END_OF_SINGLE_UTTERANCE&lt;/code&gt;: only &lt;code&gt;event_type&lt;/code&gt;.&lt;/li&gt;
-   * &lt;/ul&gt;
+   * &lt;ul&gt; &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_TRANSCRIPT&lt;/code&gt;: &lt;code&gt;transcript&lt;/code&gt; and possibly &lt;code&gt;is_final&lt;/code&gt;.&lt;/li&gt; &lt;li&gt;for &lt;code&gt;MESSAGE_TYPE_END_OF_SINGLE_UTTERANCE&lt;/code&gt;: only &lt;code&gt;event_type&lt;/code&gt;.&lt;/li&gt; &lt;/ul&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.StreamingRecognitionResult}

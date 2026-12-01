@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Message for streaming notifications in real time via
- * &lt;a href="index.html#ondewo.nlu.Users.StreamNotifications"&gt;Users.StreamNotifications&lt;/a&gt;.
+ * Message for streaming notifications in real time via &lt;a href="index.html#ondewo.nlu.Users.StreamNotifications"&gt;Users.StreamNotifications&lt;/a&gt;.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.StreamNotificationsRequest}
@@ -295,8 +294,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Message for streaming notifications in real time via
-   * &lt;a href="index.html#ondewo.nlu.Users.StreamNotifications"&gt;Users.StreamNotifications&lt;/a&gt;.
+   * Message for streaming notifications in real time via &lt;a href="index.html#ondewo.nlu.Users.StreamNotifications"&gt;Users.StreamNotifications&lt;/a&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.StreamNotificationsRequest}

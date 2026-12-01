@@ -554,6 +554,47 @@ private static final long serialVersionUID = 0L;
     return llmTelemetryReport_ == null ? com.ondewo.nlu.LlmTelemetryReport.getDefaultInstance() : llmTelemetryReport_;
   }
 
+  public static final int INTERRUPTION_FIELD_NUMBER = 12;
+  private com.ondewo.nlu.SessionStepInterruption interruption_;
+  /**
+   * <pre>
+   * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+   * stored and ignores a value a client sends.
+   * </pre>
+   *
+   * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+   * @return Whether the interruption field is set.
+   */
+  @java.lang.Override
+  public boolean hasInterruption() {
+    return ((bitField0_ & 0x00000040) != 0);
+  }
+  /**
+   * <pre>
+   * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+   * stored and ignores a value a client sends.
+   * </pre>
+   *
+   * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+   * @return The interruption.
+   */
+  @java.lang.Override
+  public com.ondewo.nlu.SessionStepInterruption getInterruption() {
+    return interruption_ == null ? com.ondewo.nlu.SessionStepInterruption.getDefaultInstance() : interruption_;
+  }
+  /**
+   * <pre>
+   * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+   * stored and ignores a value a client sends.
+   * </pre>
+   *
+   * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+   */
+  @java.lang.Override
+  public com.ondewo.nlu.SessionStepInterruptionOrBuilder getInterruptionOrBuilder() {
+    return interruption_ == null ? com.ondewo.nlu.SessionStepInterruption.getDefaultInstance() : interruption_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -600,6 +641,9 @@ private static final long serialVersionUID = 0L;
     }
     if (((bitField0_ & 0x00000020) != 0)) {
       output.writeMessage(11, getLlmTelemetryReport());
+    }
+    if (((bitField0_ & 0x00000040) != 0)) {
+      output.writeMessage(12, getInterruption());
     }
     getUnknownFields().writeTo(output);
   }
@@ -655,6 +699,10 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00000020) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(11, getLlmTelemetryReport());
+    }
+    if (((bitField0_ & 0x00000040) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(12, getInterruption());
     }
     return size;
   }
@@ -720,6 +768,11 @@ private static final long serialVersionUID = 0L;
       if (!getLlmTelemetryReport()
           .equals(other.getLlmTelemetryReport())) return false;
     }
+    if (hasInterruption() != other.hasInterruption()) return false;
+    if (hasInterruption()) {
+      if (!getInterruption()
+          .equals(other.getInterruption())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -768,6 +821,10 @@ private static final long serialVersionUID = 0L;
     if (hasLlmTelemetryReport()) {
       hash = (37 * hash) + LLM_TELEMETRY_REPORT_FIELD_NUMBER;
       hash = (53 * hash) + getLlmTelemetryReport().hashCode();
+    }
+    if (hasInterruption()) {
+      hash = (37 * hash) + INTERRUPTION_FIELD_NUMBER;
+      hash = (53 * hash) + getInterruption().hashCode();
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -911,6 +968,7 @@ private static final long serialVersionUID = 0L;
         internalGetModifiedAtFieldBuilder();
         internalGetAudioFileResourcesFieldBuilder();
         internalGetLlmTelemetryReportFieldBuilder();
+        internalGetInterruptionFieldBuilder();
       }
     }
     @java.lang.Override
@@ -963,6 +1021,11 @@ private static final long serialVersionUID = 0L;
       if (llmTelemetryReportBuilder_ != null) {
         llmTelemetryReportBuilder_.dispose();
         llmTelemetryReportBuilder_ = null;
+      }
+      interruption_ = null;
+      if (interruptionBuilder_ != null) {
+        interruptionBuilder_.dispose();
+        interruptionBuilder_ = null;
       }
       return this;
     }
@@ -1065,6 +1128,12 @@ private static final long serialVersionUID = 0L;
             : llmTelemetryReportBuilder_.build();
         to_bitField0_ |= 0x00000020;
       }
+      if (((from_bitField0_ & 0x00000800) != 0)) {
+        result.interruption_ = interruptionBuilder_ == null
+            ? interruption_
+            : interruptionBuilder_.build();
+        to_bitField0_ |= 0x00000040;
+      }
       result.bitField0_ |= to_bitField0_;
     }
 
@@ -1164,6 +1233,9 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasLlmTelemetryReport()) {
         mergeLlmTelemetryReport(other.getLlmTelemetryReport());
+      }
+      if (other.hasInterruption()) {
+        mergeInterruption(other.getInterruption());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -1274,6 +1346,13 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000400;
               break;
             } // case 90
+            case 98: {
+              input.readMessage(
+                  internalGetInterruptionFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000800;
+              break;
+            } // case 98
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -3145,6 +3224,172 @@ private static final long serialVersionUID = 0L;
         llmTelemetryReport_ = null;
       }
       return llmTelemetryReportBuilder_;
+    }
+
+    private com.ondewo.nlu.SessionStepInterruption interruption_;
+    private com.google.protobuf.SingleFieldBuilder<
+        com.ondewo.nlu.SessionStepInterruption, com.ondewo.nlu.SessionStepInterruption.Builder, com.ondewo.nlu.SessionStepInterruptionOrBuilder> interruptionBuilder_;
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     * @return Whether the interruption field is set.
+     */
+    public boolean hasInterruption() {
+      return ((bitField0_ & 0x00000800) != 0);
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     * @return The interruption.
+     */
+    public com.ondewo.nlu.SessionStepInterruption getInterruption() {
+      if (interruptionBuilder_ == null) {
+        return interruption_ == null ? com.ondewo.nlu.SessionStepInterruption.getDefaultInstance() : interruption_;
+      } else {
+        return interruptionBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    public Builder setInterruption(com.ondewo.nlu.SessionStepInterruption value) {
+      if (interruptionBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        interruption_ = value;
+      } else {
+        interruptionBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00000800;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    public Builder setInterruption(
+        com.ondewo.nlu.SessionStepInterruption.Builder builderForValue) {
+      if (interruptionBuilder_ == null) {
+        interruption_ = builderForValue.build();
+      } else {
+        interruptionBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000800;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    public Builder mergeInterruption(com.ondewo.nlu.SessionStepInterruption value) {
+      if (interruptionBuilder_ == null) {
+        if (((bitField0_ & 0x00000800) != 0) &&
+          interruption_ != null &&
+          interruption_ != com.ondewo.nlu.SessionStepInterruption.getDefaultInstance()) {
+          getInterruptionBuilder().mergeFrom(value);
+        } else {
+          interruption_ = value;
+        }
+      } else {
+        interruptionBuilder_.mergeFrom(value);
+      }
+      if (interruption_ != null) {
+        bitField0_ |= 0x00000800;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    public Builder clearInterruption() {
+      bitField0_ = (bitField0_ & ~0x00000800);
+      interruption_ = null;
+      if (interruptionBuilder_ != null) {
+        interruptionBuilder_.dispose();
+        interruptionBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    public com.ondewo.nlu.SessionStepInterruption.Builder getInterruptionBuilder() {
+      bitField0_ |= 0x00000800;
+      onChanged();
+      return internalGetInterruptionFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    public com.ondewo.nlu.SessionStepInterruptionOrBuilder getInterruptionOrBuilder() {
+      if (interruptionBuilder_ != null) {
+        return interruptionBuilder_.getMessageOrBuilder();
+      } else {
+        return interruption_ == null ?
+            com.ondewo.nlu.SessionStepInterruption.getDefaultInstance() : interruption_;
+      }
+    }
+    /**
+     * <pre>
+     * Read-only. How the step's turn was interrupted; set only when it was. The server fills it from the step it
+     * stored and ignores a value a client sends.
+     * </pre>
+     *
+     * <code>.ondewo.nlu.SessionStepInterruption interruption = 12;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilder<
+        com.ondewo.nlu.SessionStepInterruption, com.ondewo.nlu.SessionStepInterruption.Builder, com.ondewo.nlu.SessionStepInterruptionOrBuilder> 
+        internalGetInterruptionFieldBuilder() {
+      if (interruptionBuilder_ == null) {
+        interruptionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+            com.ondewo.nlu.SessionStepInterruption, com.ondewo.nlu.SessionStepInterruption.Builder, com.ondewo.nlu.SessionStepInterruptionOrBuilder>(
+                getInterruption(),
+                getParentForChildren(),
+                isClean());
+        interruption_ = null;
+      }
+      return interruptionBuilder_;
     }
 
     // @@protoc_insertion_point(builder_scope:ondewo.nlu.SessionStep)

@@ -7,9 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * A key + up/down counts breakdown bucket (by language / intent / author type / ...).
- * A feedback-native filter for feedback list + analytics requests, complementing SessionFilter (which
- * filters the parent sessions). All set fields are AND-combined; repeated fields are OR-within-field.
+ * A key + up/down counts breakdown bucket (by language / intent / author type / ...). A feedback-native filter for feedback list + analytics requests, complementing SessionFilter (which filters the parent sessions). All set fields are AND-combined; repeated fields are OR-within-field.
  * </pre>
  *
  * Protobuf type {@code ondewo.nlu.FeedbackFilter}
@@ -983,9 +981,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * A key + up/down counts breakdown bucket (by language / intent / author type / ...).
-   * A feedback-native filter for feedback list + analytics requests, complementing SessionFilter (which
-   * filters the parent sessions). All set fields are AND-combined; repeated fields are OR-within-field.
+   * A key + up/down counts breakdown bucket (by language / intent / author type / ...). A feedback-native filter for feedback list + analytics requests, complementing SessionFilter (which filters the parent sessions). All set fields are AND-combined; repeated fields are OR-within-field.
    * </pre>
    *
    * Protobuf type {@code ondewo.nlu.FeedbackFilter}

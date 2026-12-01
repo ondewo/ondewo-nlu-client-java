@@ -7,8 +7,7 @@ package com.ondewo.nlu;
 
 /**
  * <pre>
- * Identifies whether a transcription was produced by an automatic
- * speech-to-text system or by a human annotator.
+ * Identifies whether a transcription was produced by an automatic speech-to-text system or by a human annotator.
  * </pre>
  *
  * Protobuf enum {@code ondewo.nlu.TranscriptionType}
