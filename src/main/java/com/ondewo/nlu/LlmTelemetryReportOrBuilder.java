@@ -623,4 +623,58 @@ public interface LlmTelemetryReportOrBuilder extends
    */
   com.ondewo.nlu.LlmBaseUrlUsageOrBuilder getBaseUrlsUsedOrBuilder(
       int index);
+
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  java.util.List<com.ondewo.nlu.LlmAgentNodeEvent> 
+      getLlmAgentNodeEventsList();
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  com.ondewo.nlu.LlmAgentNodeEvent getLlmAgentNodeEvents(int index);
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  int getLlmAgentNodeEventsCount();
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  java.util.List<? extends com.ondewo.nlu.LlmAgentNodeEventOrBuilder> 
+      getLlmAgentNodeEventsOrBuilderList();
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  com.ondewo.nlu.LlmAgentNodeEventOrBuilder getLlmAgentNodeEventsOrBuilder(
+      int index);
 }

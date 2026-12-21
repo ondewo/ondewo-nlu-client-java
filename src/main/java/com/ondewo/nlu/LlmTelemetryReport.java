@@ -41,6 +41,7 @@ private static final long serialVersionUID = 0L;
     finishReasonDistribution_ = java.util.Collections.emptyList();
     reasoningEffortDistribution_ = java.util.Collections.emptyList();
     baseUrlsUsed_ = java.util.Collections.emptyList();
+    llmAgentNodeEvents_ = java.util.Collections.emptyList();
   }
 
   public static final com.google.protobuf.Descriptors.Descriptor
@@ -919,6 +920,77 @@ private static final long serialVersionUID = 0L;
     return baseUrlsUsed_.get(index);
   }
 
+  public static final int LLM_AGENT_NODE_EVENTS_FIELD_NUMBER = 22;
+  @SuppressWarnings("serial")
+  private java.util.List<com.ondewo.nlu.LlmAgentNodeEvent> llmAgentNodeEvents_;
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  @java.lang.Override
+  public java.util.List<com.ondewo.nlu.LlmAgentNodeEvent> getLlmAgentNodeEventsList() {
+    return llmAgentNodeEvents_;
+  }
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  @java.lang.Override
+  public java.util.List<? extends com.ondewo.nlu.LlmAgentNodeEventOrBuilder> 
+      getLlmAgentNodeEventsOrBuilderList() {
+    return llmAgentNodeEvents_;
+  }
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  @java.lang.Override
+  public int getLlmAgentNodeEventsCount() {
+    return llmAgentNodeEvents_.size();
+  }
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  @java.lang.Override
+  public com.ondewo.nlu.LlmAgentNodeEvent getLlmAgentNodeEvents(int index) {
+    return llmAgentNodeEvents_.get(index);
+  }
+  /**
+   * <pre>
+   * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+   * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+   * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+   * </pre>
+   *
+   * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+   */
+  @java.lang.Override
+  public com.ondewo.nlu.LlmAgentNodeEventOrBuilder getLlmAgentNodeEventsOrBuilder(
+      int index) {
+    return llmAgentNodeEvents_.get(index);
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -995,6 +1067,9 @@ private static final long serialVersionUID = 0L;
     }
     for (int i = 0; i < baseUrlsUsed_.size(); i++) {
       output.writeMessage(21, baseUrlsUsed_.get(i));
+    }
+    for (int i = 0; i < llmAgentNodeEvents_.size(); i++) {
+      output.writeMessage(22, llmAgentNodeEvents_.get(i));
     }
     getUnknownFields().writeTo(output);
   }
@@ -1129,6 +1204,15 @@ private static final long serialVersionUID = 0L;
           }
           size += 2 * count;
         }
+
+        {
+          final int count = llmAgentNodeEvents_.size();
+          for (int i = 0; i < count; i++) {
+            size += com.google.protobuf.CodedOutputStream
+              .computeMessageSizeNoTag(llmAgentNodeEvents_.get(i));
+          }
+          size += 2 * count;
+        }
     return size;
   }
   @java.lang.Override
@@ -1213,6 +1297,8 @@ private static final long serialVersionUID = 0L;
     }
     if (!getBaseUrlsUsedList()
         .equals(other.getBaseUrlsUsedList())) return false;
+    if (!getLlmAgentNodeEventsList()
+        .equals(other.getLlmAgentNodeEventsList())) return false;
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -1298,6 +1384,10 @@ private static final long serialVersionUID = 0L;
     if (getBaseUrlsUsedCount() > 0) {
       hash = (37 * hash) + BASE_URLS_USED_FIELD_NUMBER;
       hash = (53 * hash) + getBaseUrlsUsedList().hashCode();
+    }
+    if (getLlmAgentNodeEventsCount() > 0) {
+      hash = (37 * hash) + LLM_AGENT_NODE_EVENTS_FIELD_NUMBER;
+      hash = (53 * hash) + getLlmAgentNodeEventsList().hashCode();
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -1447,6 +1537,7 @@ private static final long serialVersionUID = 0L;
         internalGetReasoningEffortDistributionFieldBuilder();
         internalGetSafetyStatsFieldBuilder();
         internalGetBaseUrlsUsedFieldBuilder();
+        internalGetLlmAgentNodeEventsFieldBuilder();
       }
     }
     @java.lang.Override
@@ -1548,6 +1639,13 @@ private static final long serialVersionUID = 0L;
         baseUrlsUsedBuilder_.clear();
       }
       bitField0_ = (bitField0_ & ~0x00100000);
+      if (llmAgentNodeEventsBuilder_ == null) {
+        llmAgentNodeEvents_ = java.util.Collections.emptyList();
+      } else {
+        llmAgentNodeEvents_ = null;
+        llmAgentNodeEventsBuilder_.clear();
+      }
+      bitField0_ = (bitField0_ & ~0x00200000);
       return this;
     }
 
@@ -1661,6 +1759,15 @@ private static final long serialVersionUID = 0L;
         result.baseUrlsUsed_ = baseUrlsUsed_;
       } else {
         result.baseUrlsUsed_ = baseUrlsUsedBuilder_.build();
+      }
+      if (llmAgentNodeEventsBuilder_ == null) {
+        if (((bitField0_ & 0x00200000) != 0)) {
+          llmAgentNodeEvents_ = java.util.Collections.unmodifiableList(llmAgentNodeEvents_);
+          bitField0_ = (bitField0_ & ~0x00200000);
+        }
+        result.llmAgentNodeEvents_ = llmAgentNodeEvents_;
+      } else {
+        result.llmAgentNodeEvents_ = llmAgentNodeEventsBuilder_.build();
       }
     }
 
@@ -2003,6 +2110,32 @@ private static final long serialVersionUID = 0L;
           }
         }
       }
+      if (llmAgentNodeEventsBuilder_ == null) {
+        if (!other.llmAgentNodeEvents_.isEmpty()) {
+          if (llmAgentNodeEvents_.isEmpty()) {
+            llmAgentNodeEvents_ = other.llmAgentNodeEvents_;
+            bitField0_ = (bitField0_ & ~0x00200000);
+          } else {
+            ensureLlmAgentNodeEventsIsMutable();
+            llmAgentNodeEvents_.addAll(other.llmAgentNodeEvents_);
+          }
+          onChanged();
+        }
+      } else {
+        if (!other.llmAgentNodeEvents_.isEmpty()) {
+          if (llmAgentNodeEventsBuilder_.isEmpty()) {
+            llmAgentNodeEventsBuilder_.dispose();
+            llmAgentNodeEventsBuilder_ = null;
+            llmAgentNodeEvents_ = other.llmAgentNodeEvents_;
+            bitField0_ = (bitField0_ & ~0x00200000);
+            llmAgentNodeEventsBuilder_ = 
+              com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                 internalGetLlmAgentNodeEventsFieldBuilder() : null;
+          } else {
+            llmAgentNodeEventsBuilder_.addAllMessages(other.llmAgentNodeEvents_);
+          }
+        }
+      }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
@@ -2216,6 +2349,19 @@ private static final long serialVersionUID = 0L;
               }
               break;
             } // case 170
+            case 178: {
+              com.ondewo.nlu.LlmAgentNodeEvent m =
+                  input.readMessage(
+                      com.ondewo.nlu.LlmAgentNodeEvent.parser(),
+                      extensionRegistry);
+              if (llmAgentNodeEventsBuilder_ == null) {
+                ensureLlmAgentNodeEventsIsMutable();
+                llmAgentNodeEvents_.add(m);
+              } else {
+                llmAgentNodeEventsBuilder_.addMessage(m);
+              }
+              break;
+            } // case 178
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -6177,6 +6323,354 @@ private static final long serialVersionUID = 0L;
         baseUrlsUsed_ = null;
       }
       return baseUrlsUsedBuilder_;
+    }
+
+    private java.util.List<com.ondewo.nlu.LlmAgentNodeEvent> llmAgentNodeEvents_ =
+      java.util.Collections.emptyList();
+    private void ensureLlmAgentNodeEventsIsMutable() {
+      if (!((bitField0_ & 0x00200000) != 0)) {
+        llmAgentNodeEvents_ = new java.util.ArrayList<com.ondewo.nlu.LlmAgentNodeEvent>(llmAgentNodeEvents_);
+        bitField0_ |= 0x00200000;
+       }
+    }
+
+    private com.google.protobuf.RepeatedFieldBuilder<
+        com.ondewo.nlu.LlmAgentNodeEvent, com.ondewo.nlu.LlmAgentNodeEvent.Builder, com.ondewo.nlu.LlmAgentNodeEventOrBuilder> llmAgentNodeEventsBuilder_;
+
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public java.util.List<com.ondewo.nlu.LlmAgentNodeEvent> getLlmAgentNodeEventsList() {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        return java.util.Collections.unmodifiableList(llmAgentNodeEvents_);
+      } else {
+        return llmAgentNodeEventsBuilder_.getMessageList();
+      }
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public int getLlmAgentNodeEventsCount() {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        return llmAgentNodeEvents_.size();
+      } else {
+        return llmAgentNodeEventsBuilder_.getCount();
+      }
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public com.ondewo.nlu.LlmAgentNodeEvent getLlmAgentNodeEvents(int index) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        return llmAgentNodeEvents_.get(index);
+      } else {
+        return llmAgentNodeEventsBuilder_.getMessage(index);
+      }
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder setLlmAgentNodeEvents(
+        int index, com.ondewo.nlu.LlmAgentNodeEvent value) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.set(index, value);
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.setMessage(index, value);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder setLlmAgentNodeEvents(
+        int index, com.ondewo.nlu.LlmAgentNodeEvent.Builder builderForValue) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.set(index, builderForValue.build());
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.setMessage(index, builderForValue.build());
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder addLlmAgentNodeEvents(com.ondewo.nlu.LlmAgentNodeEvent value) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.add(value);
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.addMessage(value);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder addLlmAgentNodeEvents(
+        int index, com.ondewo.nlu.LlmAgentNodeEvent value) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.add(index, value);
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.addMessage(index, value);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder addLlmAgentNodeEvents(
+        com.ondewo.nlu.LlmAgentNodeEvent.Builder builderForValue) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.add(builderForValue.build());
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.addMessage(builderForValue.build());
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder addLlmAgentNodeEvents(
+        int index, com.ondewo.nlu.LlmAgentNodeEvent.Builder builderForValue) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.add(index, builderForValue.build());
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.addMessage(index, builderForValue.build());
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder addAllLlmAgentNodeEvents(
+        java.lang.Iterable<? extends com.ondewo.nlu.LlmAgentNodeEvent> values) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        ensureLlmAgentNodeEventsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, llmAgentNodeEvents_);
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.addAllMessages(values);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder clearLlmAgentNodeEvents() {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        llmAgentNodeEvents_ = java.util.Collections.emptyList();
+        bitField0_ = (bitField0_ & ~0x00200000);
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.clear();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public Builder removeLlmAgentNodeEvents(int index) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        ensureLlmAgentNodeEventsIsMutable();
+        llmAgentNodeEvents_.remove(index);
+        onChanged();
+      } else {
+        llmAgentNodeEventsBuilder_.remove(index);
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public com.ondewo.nlu.LlmAgentNodeEvent.Builder getLlmAgentNodeEventsBuilder(
+        int index) {
+      return internalGetLlmAgentNodeEventsFieldBuilder().getBuilder(index);
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public com.ondewo.nlu.LlmAgentNodeEventOrBuilder getLlmAgentNodeEventsOrBuilder(
+        int index) {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        return llmAgentNodeEvents_.get(index);  } else {
+        return llmAgentNodeEventsBuilder_.getMessageOrBuilder(index);
+      }
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public java.util.List<? extends com.ondewo.nlu.LlmAgentNodeEventOrBuilder> 
+         getLlmAgentNodeEventsOrBuilderList() {
+      if (llmAgentNodeEventsBuilder_ != null) {
+        return llmAgentNodeEventsBuilder_.getMessageOrBuilderList();
+      } else {
+        return java.util.Collections.unmodifiableList(llmAgentNodeEvents_);
+      }
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public com.ondewo.nlu.LlmAgentNodeEvent.Builder addLlmAgentNodeEventsBuilder() {
+      return internalGetLlmAgentNodeEventsFieldBuilder().addBuilder(
+          com.ondewo.nlu.LlmAgentNodeEvent.getDefaultInstance());
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public com.ondewo.nlu.LlmAgentNodeEvent.Builder addLlmAgentNodeEventsBuilder(
+        int index) {
+      return internalGetLlmAgentNodeEventsFieldBuilder().addBuilder(
+          index, com.ondewo.nlu.LlmAgentNodeEvent.getDefaultInstance());
+    }
+    /**
+     * <pre>
+     * The AI Team node events of the turn, as the streaming DetectIntent reported them live (&lt;code&gt;LlmAgentNodeEvent&lt;/code&gt;):
+     * a started and a completed or failed event per node run, nested nodes included. Kept with the turn's report so a
+     * client can replay the turn on the AI Team graph after the stream has ended. Empty for a turn no AI Team answered.
+     * </pre>
+     *
+     * <code>repeated .ondewo.nlu.LlmAgentNodeEvent llm_agent_node_events = 22;</code>
+     */
+    public java.util.List<com.ondewo.nlu.LlmAgentNodeEvent.Builder> 
+         getLlmAgentNodeEventsBuilderList() {
+      return internalGetLlmAgentNodeEventsFieldBuilder().getBuilderList();
+    }
+    private com.google.protobuf.RepeatedFieldBuilder<
+        com.ondewo.nlu.LlmAgentNodeEvent, com.ondewo.nlu.LlmAgentNodeEvent.Builder, com.ondewo.nlu.LlmAgentNodeEventOrBuilder> 
+        internalGetLlmAgentNodeEventsFieldBuilder() {
+      if (llmAgentNodeEventsBuilder_ == null) {
+        llmAgentNodeEventsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+            com.ondewo.nlu.LlmAgentNodeEvent, com.ondewo.nlu.LlmAgentNodeEvent.Builder, com.ondewo.nlu.LlmAgentNodeEventOrBuilder>(
+                llmAgentNodeEvents_,
+                ((bitField0_ & 0x00200000) != 0),
+                getParentForChildren(),
+                isClean());
+        llmAgentNodeEvents_ = null;
+      }
+      return llmAgentNodeEventsBuilder_;
     }
 
     // @@protoc_insertion_point(builder_scope:ondewo.nlu.LlmTelemetryReport)

@@ -1658,6 +1658,68 @@ public final class SessionsGrpc {
     return getListAudioFilesMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.ondewo.nlu.ListLlmAgentTeamRunsRequest,
+      com.ondewo.nlu.ListLlmAgentTeamRunsResponse> getListLlmAgentTeamRunsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListLlmAgentTeamRuns",
+      requestType = com.ondewo.nlu.ListLlmAgentTeamRunsRequest.class,
+      responseType = com.ondewo.nlu.ListLlmAgentTeamRunsResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.ondewo.nlu.ListLlmAgentTeamRunsRequest,
+      com.ondewo.nlu.ListLlmAgentTeamRunsResponse> getListLlmAgentTeamRunsMethod() {
+    io.grpc.MethodDescriptor<com.ondewo.nlu.ListLlmAgentTeamRunsRequest, com.ondewo.nlu.ListLlmAgentTeamRunsResponse> getListLlmAgentTeamRunsMethod;
+    if ((getListLlmAgentTeamRunsMethod = SessionsGrpc.getListLlmAgentTeamRunsMethod) == null) {
+      synchronized (SessionsGrpc.class) {
+        if ((getListLlmAgentTeamRunsMethod = SessionsGrpc.getListLlmAgentTeamRunsMethod) == null) {
+          SessionsGrpc.getListLlmAgentTeamRunsMethod = getListLlmAgentTeamRunsMethod =
+              io.grpc.MethodDescriptor.<com.ondewo.nlu.ListLlmAgentTeamRunsRequest, com.ondewo.nlu.ListLlmAgentTeamRunsResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListLlmAgentTeamRuns"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.ondewo.nlu.ListLlmAgentTeamRunsRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.ondewo.nlu.ListLlmAgentTeamRunsResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new SessionsMethodDescriptorSupplier("ListLlmAgentTeamRuns"))
+              .build();
+        }
+      }
+    }
+    return getListLlmAgentTeamRunsMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest,
+      com.ondewo.nlu.LlmAgentTeamConfigSnapshot> getGetLlmAgentTeamConfigSnapshotMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetLlmAgentTeamConfigSnapshot",
+      requestType = com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest.class,
+      responseType = com.ondewo.nlu.LlmAgentTeamConfigSnapshot.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest,
+      com.ondewo.nlu.LlmAgentTeamConfigSnapshot> getGetLlmAgentTeamConfigSnapshotMethod() {
+    io.grpc.MethodDescriptor<com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest, com.ondewo.nlu.LlmAgentTeamConfigSnapshot> getGetLlmAgentTeamConfigSnapshotMethod;
+    if ((getGetLlmAgentTeamConfigSnapshotMethod = SessionsGrpc.getGetLlmAgentTeamConfigSnapshotMethod) == null) {
+      synchronized (SessionsGrpc.class) {
+        if ((getGetLlmAgentTeamConfigSnapshotMethod = SessionsGrpc.getGetLlmAgentTeamConfigSnapshotMethod) == null) {
+          SessionsGrpc.getGetLlmAgentTeamConfigSnapshotMethod = getGetLlmAgentTeamConfigSnapshotMethod =
+              io.grpc.MethodDescriptor.<com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest, com.ondewo.nlu.LlmAgentTeamConfigSnapshot>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetLlmAgentTeamConfigSnapshot"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.ondewo.nlu.LlmAgentTeamConfigSnapshot.getDefaultInstance()))
+              .setSchemaDescriptor(new SessionsMethodDescriptorSupplier("GetLlmAgentTeamConfigSnapshot"))
+              .build();
+        }
+      }
+    }
+    return getGetLlmAgentTeamConfigSnapshotMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -2291,6 +2353,28 @@ public final class SessionsGrpc {
     default void listAudioFiles(com.ondewo.nlu.ListAudioFilesRequest request,
         io.grpc.stub.StreamObserver<com.ondewo.nlu.ListAudioFilesResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListAudioFilesMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * Lists the runs of LLM agent teams (AI Teams) of an agent, newest first, narrowed by an
+     * LlmAgentTeamRunFilter. One run is one turn of a session that an LLM agent team answered.
+     * </pre>
+     */
+    default void listLlmAgentTeamRuns(com.ondewo.nlu.ListLlmAgentTeamRunsRequest request,
+        io.grpc.stub.StreamObserver<com.ondewo.nlu.ListLlmAgentTeamRunsResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListLlmAgentTeamRunsMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * Returns the LLM agent team configuration a run was executed with, by the run's
+     * llm_agent_team_run_config_hash.
+     * </pre>
+     */
+    default void getLlmAgentTeamConfigSnapshot(com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest request,
+        io.grpc.stub.StreamObserver<com.ondewo.nlu.LlmAgentTeamConfigSnapshot> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLlmAgentTeamConfigSnapshotMethod(), responseObserver);
     }
   }
 
@@ -2948,6 +3032,30 @@ public final class SessionsGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListAudioFilesMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * Lists the runs of LLM agent teams (AI Teams) of an agent, newest first, narrowed by an
+     * LlmAgentTeamRunFilter. One run is one turn of a session that an LLM agent team answered.
+     * </pre>
+     */
+    public void listLlmAgentTeamRuns(com.ondewo.nlu.ListLlmAgentTeamRunsRequest request,
+        io.grpc.stub.StreamObserver<com.ondewo.nlu.ListLlmAgentTeamRunsResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListLlmAgentTeamRunsMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * Returns the LLM agent team configuration a run was executed with, by the run's
+     * llm_agent_team_run_config_hash.
+     * </pre>
+     */
+    public void getLlmAgentTeamConfigSnapshot(com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest request,
+        io.grpc.stub.StreamObserver<com.ondewo.nlu.LlmAgentTeamConfigSnapshot> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetLlmAgentTeamConfigSnapshotMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -3539,6 +3647,28 @@ public final class SessionsGrpc {
       return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
           getChannel(), getListAudioFilesMethod(), getCallOptions(), request);
     }
+
+    /**
+     * <pre>
+     * Lists the runs of LLM agent teams (AI Teams) of an agent, newest first, narrowed by an
+     * LlmAgentTeamRunFilter. One run is one turn of a session that an LLM agent team answered.
+     * </pre>
+     */
+    public com.ondewo.nlu.ListLlmAgentTeamRunsResponse listLlmAgentTeamRuns(com.ondewo.nlu.ListLlmAgentTeamRunsRequest request) throws io.grpc.StatusException {
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+          getChannel(), getListLlmAgentTeamRunsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Returns the LLM agent team configuration a run was executed with, by the run's
+     * llm_agent_team_run_config_hash.
+     * </pre>
+     */
+    public com.ondewo.nlu.LlmAgentTeamConfigSnapshot getLlmAgentTeamConfigSnapshot(com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest request) throws io.grpc.StatusException {
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+          getChannel(), getGetLlmAgentTeamConfigSnapshotMethod(), getCallOptions(), request);
+    }
   }
 
   /**
@@ -4115,6 +4245,28 @@ public final class SessionsGrpc {
     public com.ondewo.nlu.ListAudioFilesResponse listAudioFiles(com.ondewo.nlu.ListAudioFilesRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListAudioFilesMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Lists the runs of LLM agent teams (AI Teams) of an agent, newest first, narrowed by an
+     * LlmAgentTeamRunFilter. One run is one turn of a session that an LLM agent team answered.
+     * </pre>
+     */
+    public com.ondewo.nlu.ListLlmAgentTeamRunsResponse listLlmAgentTeamRuns(com.ondewo.nlu.ListLlmAgentTeamRunsRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListLlmAgentTeamRunsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * Returns the LLM agent team configuration a run was executed with, by the run's
+     * llm_agent_team_run_config_hash.
+     * </pre>
+     */
+    public com.ondewo.nlu.LlmAgentTeamConfigSnapshot getLlmAgentTeamConfigSnapshot(com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetLlmAgentTeamConfigSnapshotMethod(), getCallOptions(), request);
     }
   }
 
@@ -4745,6 +4897,30 @@ public final class SessionsGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListAudioFilesMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * Lists the runs of LLM agent teams (AI Teams) of an agent, newest first, narrowed by an
+     * LlmAgentTeamRunFilter. One run is one turn of a session that an LLM agent team answered.
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.ondewo.nlu.ListLlmAgentTeamRunsResponse> listLlmAgentTeamRuns(
+        com.ondewo.nlu.ListLlmAgentTeamRunsRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListLlmAgentTeamRunsMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * Returns the LLM agent team configuration a run was executed with, by the run's
+     * llm_agent_team_run_config_hash.
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.ondewo.nlu.LlmAgentTeamConfigSnapshot> getLlmAgentTeamConfigSnapshot(
+        com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetLlmAgentTeamConfigSnapshotMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_DETECT_INTENT = 0;
@@ -4799,7 +4975,9 @@ public final class SessionsGrpc {
   private static final int METHODID_DELETE_AUDIO_FILES = 49;
   private static final int METHODID_GET_AUDIO_FILE_OF_SESSION = 50;
   private static final int METHODID_LIST_AUDIO_FILES = 51;
-  private static final int METHODID_STREAMING_DETECT_INTENT = 52;
+  private static final int METHODID_LIST_LLM_AGENT_TEAM_RUNS = 52;
+  private static final int METHODID_GET_LLM_AGENT_TEAM_CONFIG_SNAPSHOT = 53;
+  private static final int METHODID_STREAMING_DETECT_INTENT = 54;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -5025,6 +5203,14 @@ public final class SessionsGrpc {
         case METHODID_LIST_AUDIO_FILES:
           serviceImpl.listAudioFiles((com.ondewo.nlu.ListAudioFilesRequest) request,
               (io.grpc.stub.StreamObserver<com.ondewo.nlu.ListAudioFilesResponse>) responseObserver);
+          break;
+        case METHODID_LIST_LLM_AGENT_TEAM_RUNS:
+          serviceImpl.listLlmAgentTeamRuns((com.ondewo.nlu.ListLlmAgentTeamRunsRequest) request,
+              (io.grpc.stub.StreamObserver<com.ondewo.nlu.ListLlmAgentTeamRunsResponse>) responseObserver);
+          break;
+        case METHODID_GET_LLM_AGENT_TEAM_CONFIG_SNAPSHOT:
+          serviceImpl.getLlmAgentTeamConfigSnapshot((com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest) request,
+              (io.grpc.stub.StreamObserver<com.ondewo.nlu.LlmAgentTeamConfigSnapshot>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -5418,6 +5604,20 @@ public final class SessionsGrpc {
               com.ondewo.nlu.ListAudioFilesRequest,
               com.ondewo.nlu.ListAudioFilesResponse>(
                 service, METHODID_LIST_AUDIO_FILES)))
+        .addMethod(
+          getListLlmAgentTeamRunsMethod(),
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+            new MethodHandlers<
+              com.ondewo.nlu.ListLlmAgentTeamRunsRequest,
+              com.ondewo.nlu.ListLlmAgentTeamRunsResponse>(
+                service, METHODID_LIST_LLM_AGENT_TEAM_RUNS)))
+        .addMethod(
+          getGetLlmAgentTeamConfigSnapshotMethod(),
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+            new MethodHandlers<
+              com.ondewo.nlu.GetLlmAgentTeamConfigSnapshotRequest,
+              com.ondewo.nlu.LlmAgentTeamConfigSnapshot>(
+                service, METHODID_GET_LLM_AGENT_TEAM_CONFIG_SNAPSHOT)))
         .build();
   }
 
@@ -5519,6 +5719,8 @@ public final class SessionsGrpc {
               .addMethod(getDeleteAudioFilesMethod())
               .addMethod(getGetAudioFileOfSessionMethod())
               .addMethod(getListAudioFilesMethod())
+              .addMethod(getListLlmAgentTeamRunsMethod())
+              .addMethod(getGetLlmAgentTeamConfigSnapshotMethod())
               .build();
         }
       }
